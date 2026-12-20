@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDBITS picks</title>
+<meta name="claude:search" content="TIDBITS is a sports betting picks website that only bets when a retail sportsbook pays more than the sharp market's fair price. It shows an illustrated bet ticket, how the price rule works, a live track record with value versus the closing line, and a lab of tested ideas that failed. Sky blue and white sports-report style, like a transparent handicapper or betting-model scorecard.">
+<meta name="description" content="Sports picks from one tested rule: bet only when BetMGM, FanDuel or DraftKings pays more than the sharp books' fair price. Every pick timestamped, every loss shown.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mute:light-dark(#4a5d75,#9fb3c8);
+--sky:light-dark(#4fb3e8,#123a5c);--skyink:light-dark(#0b2440,#eaf6ff);--pale:light-dark(#eaf5fc,#102236);
+--line:light-dark(#d5e4ef,#1f3650);--org:#ff7a1a;--orgink:light-dark(#b84d00,#ff9a4d);--paper:light-dark(#ffffff,#16283d);
+--win:light-dark(#0f6e3c,#5fd39a);--loss:light-dark(#b0322a,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.05;margin:0 0 .4em;font-weight:800}
+h1{font-size:clamp(34px,5.2vw,54px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:20px;font-weight:600;line-height:1.2}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--mute)}
+.scroll{overflow-x:auto}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--sky);color:var(--skyink);border-bottom:1px solid color-mix(in srgb,var(--skyink) 15%,transparent)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font:800 24px Outfit,sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--org)}
+nav .links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+nav .links a:hover,nav .links a:focus-visible{background:color-mix(in srgb,var(--skyink) 12%,transparent);outline:none}
+
+/* hero */
+.hero{background:var(--sky);color:var(--skyink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero .lede{color:color-mix(in srgb,var(--skyink) 80%,transparent)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.fig b{display:block;font:800 clamp(30px,3.6vw,44px)/1 Outfit,sans-serif}
+.fig span{font-size:14px;display:block;margin-top:6px}
+.fig.key b{color:var(--skyink);text-decoration:underline 5px var(--org);text-underline-offset:6px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--skyink)}
+.btn.main{background:var(--org);border-color:var(--org);color:#1a0d00}
+.btn:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+
+/* ticket illustration */
+.stage{position:relative;padding:20px 0 34px}
+.ticket{position:relative;background:var(--paper);color:var(--ink);border-radius:18px;padding:22px 24px 20px;box-shadow:0 1px 0 #fff4 inset,0 24px 0 -12px #0b244033,0 30px 60px -20px #0b244066;transform:rotate(-2.2deg);max-width:470px;margin-inline:auto}
+.ticket::before,.ticket::after{content:"";position:absolute;top:108px;width:26px;height:26px;border-radius:50%;background:var(--sky)}
+.ticket::before{left:-13px}.ticket::after{right:-13px}
+.t-head{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);padding-bottom:14px;border-bottom:2px dashed var(--line);margin-bottom:16px;min-height:76px}
+.t-head strong{display:block;font:600 19px/1.2 Outfit,sans-serif;color:var(--ink);margin-top:4px}
+.tag{align-self:start;background:var(--pale);color:var(--ink);font-weight:600;font-size:13px;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.prices{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.price{border-radius:12px;padding:12px 14px;background:var(--pale)}
+.price small{display:block;font-size:13px;color:var(--mute)}
+.price b{font:800 34px/1.1 Outfit,sans-serif}
+.price.book{background:var(--org);color:#1a0d00}.price.book small{color:#3b1e00}
+.gap{margin-top:14px}
+.gap .bar{height:12px;border-radius:6px;background:var(--pale);position:relative;overflow:hidden}
+.gap .bar i{position:absolute;inset:0 auto 0 0;background:var(--org);border-radius:6px}
+.gap p{font-size:14px;color:var(--mute);margin:8px 0 0}
+.stamp{position:absolute;right:-6px;bottom:-4px;transform:rotate(9deg);border:3px solid var(--org);color:var(--orgink);background:var(--paper);font:800 15px/1.1 Outfit,sans-serif;padding:8px 12px;border-radius:10px;text-align:center}
+.stamp span{display:block;font-size:24px}
+.ghost{position:absolute;inset:0 6% 14px 10%;background:var(--paper);opacity:.35;border-radius:18px;transform:rotate(4deg);z-index:-0}
+.stage .ticket{z-index:1}
+.sample{font-size:13px;text-align:center;margin-top:14px;color:color-mix(in srgb,var(--skyink) 75%,transparent)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:3px solid var(--ink)}
+.step{padding:22px 24px 8px 0}
+.step+.step{padding-left:24px;border-left:1px solid var(--line)}
+.step .n{font:800 52px/1 Outfit,sans-serif;color:var(--sky)}
+:root[data-theme=dark] .step .n{color:#4fb3e8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .step .n{color:#4fb3e8}}
+.step p{color:var(--mute)}
+.clv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);margin-top:44px;background:var(--pale);border-radius:20px;padding:clamp(20px,3vw,36px)}
+.move{display:grid;gap:10px;align-self:center}
+.move div{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.5em;align-items:center;gap:10px;font-size:14px}
+.move .b{height:26px;border-radius:6px;background:var(--sky)}
+.move .b.o{background:var(--org)}
+.move em{font-style:normal;font-weight:600;text-align:right}
+
+/* record */
+.rec{background:var(--pale)}
+.vhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.verdict{background:var(--paper);border-radius:16px;padding:20px 22px;border:1px solid var(--line)}
+.verdict .state{font:800 26px Outfit,sans-serif;color:var(--orgink)}
+.track{height:16px;background:var(--pale);border-radius:8px;overflow:hidden;margin:12px 0 8px}
+.track i{display:block;height:100%;background:var(--org)}
+.verdict p{font-size:14px;color:var(--mute);margin:0}
+.grid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;margin-top:28px}
+.panel{background:var(--paper);border-radius:16px;padding:20px 22px;border:1px solid var(--line)}
+.panel h3{margin-bottom:4px}.panel .sub{font-size:14px;color:var(--mute);margin:0 0 12px}
+#curve{width:100%;height:240px;display:block}
+#curve text{font:13px Inter,sans-serif;fill:var(--mute)}
+.grp{display:grid;gap:14px}
+.grp .row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px}
+.grp .row .b{height:18px;background:var(--pale);border-radius:5px;position:relative}
+.grp .row .b i{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--sky)}
+.grp .row .b i.neg{background:var(--loss)}
+.grp .row .b .z{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.grp .row em{font-style:normal;font-weight:600;text-align:right}
+.grp small{color:var(--mute);display:block;font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 12px}
+.filters button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+table{width:100%;border-collapse:collapse;background:var(--paper);border-radius:16px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mute)}
+td.r,th.r{text-align:right;white-space:nowrap}
+.res{font-weight:600;white-space:nowrap}.res.WIN{color:var(--win)}.res.LOSS{color:var(--loss)}.res.OPEN{color:var(--orgink)}
+td small{display:block;color:var(--mute);font-size:13px}
+.more{margin-top:12px}
+.updated{font-size:13px;color:var(--mute);margin-top:10px}
+
+/* lab */
+.lab .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:3px solid var(--ink)}
+.lab .card{padding:20px 20px 20px 0;border-bottom:1px solid var(--line)}
+.lab .card:nth-child(3n+2),.lab .card:nth-child(3n){padding-left:20px;border-left:1px solid var(--line)}
+.lab .big{font:800 36px/1 Outfit,sans-serif;color:var(--loss);margin-bottom:8px}
+.lab .card p{font-size:15px;color:var(--mute);margin:0}
+.lesson{margin-top:28px;font:600 clamp(20px,2.2vw,26px)/1.3 Outfit,sans-serif;max-width:40ch}
+.lesson b{color:var(--orgink)}
+
+/* rules */
+.rules{background:var(--ink);color:var(--bg)}
+.rules ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.rules li{padding:14px 0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);display:flex;gap:14px}
+.rules li::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--org);margin-top:7px}
+.rules li b{display:block}
+.rules li span{color:color-mix(in srgb,var(--bg) 75%,transparent);font-size:15px}
+
+/* follow + footer */
+.follow .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.socials a{display:flex;flex-direction:column;justify-content:center;min-height:84px;padding:14px 18px;border-radius:14px;background:var(--pale);text-decoration:none;border:1px solid var(--line)}
+.socials a b{font:600 18px Outfit,sans-serif}.socials a span{font-size:14px;color:var(--mute)}
+.socials a:hover,.socials a:focus-visible{border-color:var(--org);outline:none}
+footer{background:var(--sky);color:var(--skyink);font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px}
+footer p{max-width:none;margin:0 0 .6em}
+
+@media (max-width:860px){
+ .hero .wrap,.vhead,.grid2,.clv,.follow .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .steps,.lab .cards{grid-template-columns:minmax(0,1fr)}
+ .step+.step,.lab .card:nth-child(3n+2),.lab .card:nth-child(3n){padding-left:0;border-left:0;border-top:1px solid var(--line)}
+ .rules ul{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.socials{grid-template-columns:minmax(0,1fr)}
+ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td.r{text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav aria-label="Main"><div class="wrap">
+ <a class="logo" href="#top"><i></i>TIDBITS</a>
+ <div class="links"><a href="#how">How it works</a><a href="#record">Record</a><a href="#lab">The lab</a><a href="#follow">Follow</a></div>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+ <div>
+  <h1>We bet only when the sportsbook's price is wrong.</h1>
+  <p class="lede">No hunches, no parlays, no locks. Each pick is a price at BetMGM, FanDuel or DraftKings that pays more than the sharpest books in the world say it should. Every pick gets a timestamp, and every loss stays on the record.</p>
+  <div class="figs">
+   <div class="fig key"><b id="f-clv">+2.2%</b><span>average beat of the closing price</span></div>
+   <div class="fig"><b id="f-n">65</b><span>picks graded so far, of 150 for the verdict</span></div>
+   <div class="fig"><b id="f-wl">33–31</b><span>win–loss (noise at this size)</span></div>
+  </div>
+  <div class="cta"><a class="btn main" href="#record">See every pick</a><a class="btn" href="#how">How the rule works</a></div>
+ </div>
+ <div class="stage" aria-label="Example pick ticket">
+  <div class="ghost"></div>
+  <div class="ticket">
+   <div class="t-head"><div><span id="t-sport">NBA · player prop</span><strong id="t-bet">Zaccharie Risacher Over 10.5 points</strong></div><span class="tag" id="t-book">DraftKings</span></div>
+   <div class="prices">
+    <div class="price book"><small>Book pays</small><b id="t-price">−102</b></div>
+    <div class="price"><small>Sharp fair price</small><b id="t-fair">−104</b></div>
+   </div>
+   <div class="gap"><div class="bar"><i id="t-bar" style="width:18%"></i></div><p id="t-gap">About 1.1% more than fair. The rule only bets gaps of 1% to 6%.</p></div>
+   <div class="stamp">Beat the close<span id="t-clv">+4.5%</span></div>
+  </div>
+  <p class="sample">A real pick from the record</p>
+ </div>
+</div></header>
+
+<section class="band" id="how"><div class="wrap">
+ <h2>One rule, tested before it ever went live</h2>
+ <p class="lede">The sharpest books take big bets from professionals and move fast, so their prices are the best estimate of the truth. Retail books are slower. When they lag, we take the price.</p>
+ <div class="steps">
+  <div class="step"><div class="n">1</div><h3>Find the fair price</h3><p>Take Pinnacle, the betting exchanges and BetOnline. Strip out their margin. At least two must quote the exact same line, and the fair price is their average.</p></div>
+  <div class="step"><div class="n">2</div><h3>Compare the retail books</h3><p>Check BetMGM, FanDuel and DraftKings on game lines and player props. A pick exists only when one of them pays 1% to 6% more than fair. Bigger gaps are almost always a stale quote, so we skip them.</p></div>
+  <div class="step"><div class="n">3</div><h3>Size it, log it, judge it</h3><p>Stakes follow a quarter-Kelly rule with a 5% cap. Each pick is logged before the game, then valued against the closing price and graded after the final.</p></div>
+ </div>
+ <div class="clv">
+  <div>
+   <h3>Why we grade on the closing price, not wins</h3>
+   <p>A 50-50 bet can win five in a row by luck. The closing price is the market's final, best-informed number. Beat it often enough and profit follows over time; fail to beat it and no hot streak lasts.</p>
+   <p style="margin:0">So the verdict is set in advance: after 150 picks, the average beat of the close must be more than two standard errors above zero. Until then, we call it unproven.</p>
+  </div>
+  <div>
+   <div class="move" id="move" aria-label="How the market moved after a real pick">
+    <div><span>We bet at</span><span class="b o" style="width:100%"></span><em>−102</em></div>
+    <div><span>Fair at pick</span><span class="b" style="width:98%"></span><em>−104</em></div>
+    <div><span>Fair at close</span><span class="b" style="width:91%"></span><em>−112</em></div>
+   </div>
+   <p class="sub" id="m-cap" style="font-size:14px;color:var(--mute);margin:10px 0 0">Zaccharie Risacher Over 10.5 points (NBA). By tip-off the market agreed with us: our price was 4.5% better than the close. Bar length is the payout per dollar.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="rec band" id="record"><div class="wrap">
+ <div class="vhead">
+  <div>
+   <h2 id="r-title">Ahead of the closing price so far, but not yet proven</h2>
+   <p class="lede" style="margin:0">Every pick the system has made, straight from the ledger. Paper stakes, in units (1u = 1% of bankroll).</p>
+  </div>
+  <div class="verdict">
+   <div class="state" id="v-state">In progress</div>
+   <div class="track"><i id="v-bar" style="width:43%"></i></div>
+   <p id="v-text">65 of 150 picks valued. Pass needs the average beat of the close to stay more than two standard errors above zero.</p>
+  </div>
+ </div>
+ <div class="grid2">
+  <div class="panel"><h3>Average beat of the close, pick by pick</h3><p class="sub" id="c-sub">Running average across all valued picks</p><svg id="curve" role="img" aria-label="Running average value versus the closing price"></svg></div>
+  <div class="panel"><h3>By market</h3><p class="sub">Average beat of the close, with picks valued</p><div class="grp" id="groups"></div></div>
+ </div>
+ <div class="filters" role="group" aria-label="Filter by sport" id="filters"></div>
+ <div class="scroll"><table class="stack" id="picks"><thead><tr><th>Pick</th><th>Sport</th><th>Book</th><th class="r">Price</th><th class="r">Vs close</th><th class="r">Result</th></tr></thead><tbody></tbody></table></div>
+ <button class="btn more" id="more" type="button" hidden style="background:var(--paper);color:var(--ink);border-color:var(--ink);cursor:pointer;font:inherit;font-weight:600">Show more</button>
+ <p class="updated" id="updated"></p>
+</div></section>
+
+<section class="lab band" id="lab"><div class="wrap">
+ <h2>The lab: what we tested and threw out</h2>
+ <p class="lede">Most betting accounts show you their wins. Here are the ideas that failed our own tests, with the numbers. If an idea can't beat the market on data it hasn't seen, it doesn't send picks.</p>
+ <div class="cards" id="cards"></div>
+ <p class="lesson">Stats models can predict games well and still lose money, because the line already knows it. <b>The edge is in the price, not the prediction.</b></p>
+</div></section>
+
+<section class="rules band"><div class="wrap">
+ <h2>What we will never do</h2>
+ <ul>
+  <li><div><b>No pick when there's no edge</b><span>Some days the answer is pass. We post that too.</span></div></li>
+  <li><div><b>No parlays, teasers or promos</b><span>Stacking bets multiplies the book's margin. Boosts aren't a system.</span></div></li>
+  <li><div><b>No deleting losses</b><span>The ledger is written by code and never edited by hand.</span></div></li>
+  <li><div><b>No picks after the fact</b><span>Every pick is posted before start time with its price and book.</span></div></li>
+  <li><div><b>No guarantees</b><span>An edge of a few percent still loses often. Bet only what you can lose.</span></div></li>
+  <li><div><b>No moving the goalposts</b><span>The pass mark was set before the first live pick and stays put.</span></div></li>
+ </ul>
+</div></section>
+
+<section class="follow band" id="follow"><div class="wrap">
+ <div>
+  <h2>Get the picks before tip-off</h2>
+  <p class="lede">Picks post as soon as a price qualifies, results every morning, and a full scorecard every Monday. NFL, college football, NBA and college basketball.</p>
+ </div>
+ <div class="socials" id="socials"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+ <div><a class="logo" href="#top"><i></i>TIDBITS</a></div>
+ <div>
+  <p><b>21+ only. Gambling problem? Call 1-800-GAMBLER</b> (1-800-426-2537) or visit ncpgambling.org.</p>
+  <p>For information and entertainment only, not financial advice. Results so far are paper results: picks are logged and graded by code at the stated stakes. Past results don't predict future ones. Bet only where it's legal for you. We take no affiliate money from sportsbooks.</p>
+ </div>
+</div></footer>
+
+<script>
+{
+const SOCIAL=[
+ {name:'X',handle:'@tidbitsbets',url:'https://x.com/tidbitsbets',what:'Picks before the games, results every morning, scorecard every Monday'}];
+const LAB=[
+ {big:'−3.1%',t:'NBA player model',p:'Beat plain averages at forecasting points, rebounds and assists. But its 296 bets lost 3.1% against the closing price.'},
+ {big:'−0.01',t:'College hoops stats model',p:'6,703 unseen games. Its disagreement with the line predicted nothing (slope −0.01 ± 0.05).'},
+ {big:'6 / 148',t:'Hockey',p:'The price rule found only 6 picks in 148 games, below the pre-set mark. Dropped.'},
+ {big:'~0%',t:'One sharp book alone',p:'Using BetOnline as the only fair price found no value. Averaging two or more sources did.'},
+ {big:'−0.2%',t:'Guessing unquoted lines',p:'Pricing a line the sharp books don\'t quote, by shifting from a nearby one, lost value.'},
+ {big:'Fail',t:'eBasketball model',p:'45,794 games. Better than recent form in one league, not the other, so it failed the rule set in advance.'}];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const sgn=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1);
+const am=d=>d>=2?'+'+Math.round((d-1)*100):'−'+Math.round(100/(d-1));
+
+$('socials').innerHTML=SOCIAL.map(s=>`<a href="${esc(s.url)}" rel="noopener"><b>${esc(s.name)} · ${esc(s.handle)}</b><span>${esc(s.what)}</span></a>`).join('');
+$('cards').innerHTML=LAB.map(c=>`<div class="card"><div class="big">${esc(c.big)}</div><h3>${esc(c.t)}</h3><p>${esc(c.p)}</p></div>`).join('');
+
+let all=[],sport='All',shown=25;
+const label={WIN:'Won',LOSS:'Lost',PUSH:'Push',VOID:'Void',OPEN:'Open'};
+function rows(){
+ const list=all.filter(x=>sport==='All'||x.sport===sport);
+ $('picks').tBodies[0].innerHTML=list.slice(0,shown).map(x=>`<tr><td>${esc(x.bet)}<small>${esc(x.matchup)} · ${esc(x.start)}</small></td><td>${esc(x.sport)}</td><td>${esc(x.book)}</td><td class="r">${esc(x.price)}<small>${esc(x.units)}u</small></td><td class="r">${x.clv==null?'':esc(sgn(x.clv)+'%')}</td><td class="r"><span class="res ${esc(x.result)}">${esc(label[x.result]||x.result)}</span>${x.units_won==null?'':`<small>${esc(sgn(x.units_won))}u</small>`}</td></tr>`).join('');
+ $('more').hidden=list.length<=shown;
+}
+function filters(){
+ const ss=['All',...new Set(all.map(x=>x.sport))];
+ $('filters').innerHTML=ss.map(s=>`<button type="button" id="f-${esc(s)}" aria-pressed="${s===sport}">${esc(s)}</button>`).join('');
+}
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sport=b.textContent;shown=25;filters();rows()});
+$('more').addEventListener('click',()=>{shown+=50;rows()});
+
+function curve(data){
+ const svg=$('curve');
+ const draw=()=>{
+  const W=svg.clientWidth||600,H=240,L=44,R=12,T=14,B=26;
+  if(!data.length){svg.innerHTML='';return}
+  const hi=Math.max(1,...data),lo=Math.min(0,...data),y=v=>T+(hi-v)/(hi-lo)*(H-T-B),x=i=>L+i/(Math.max(1,data.length-1))*(W-L-R);
+  const ticks=[lo,0,hi].filter((v,i,a)=>a.indexOf(v)===i);
+  const path=data.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+  const area=path+`L${x(data.length-1)} ${y(0)}L${x(0)} ${y(0)}Z`;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  svg.innerHTML=ticks.map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${v===0?'stroke-width="2" stroke="var(--ink)"':''}/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${sgn(v)}%</text>`).join('')
+   +`<path d="${area}" fill="var(--sky)" opacity=".35"/><path d="${path}" fill="none" stroke="var(--sky)" stroke-width="3"/>`
+   +`<circle cx="${x(data.length-1)}" cy="${y(data.at(-1))}" r="6" fill="var(--org)"/>`
+   +`<text x="${L}" y="${H-6}">Pick 1</text><text x="${W-R}" y="${H-6}" text-anchor="end">Pick ${data.length}</text>`;
+ };
+ const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+}
+
+function groups(gs){
+ const m=Math.max(4,...gs.map(g=>Math.abs(g.clv)));
+ const z=50;
+ $('groups').innerHTML=gs.map(g=>{const w=Math.abs(g.clv)/m*50;return `<div class="row"><span>${esc(g.name)}<small>${esc(g.valued)} picks</small></span><span class="b"><i class="${g.clv<0?'neg':''}" style="left:${g.clv<0?z-w:z}%;width:${w}%"></i><span class="z" style="left:${z}%"></span></span><em>${esc(sgn(g.clv))}%</em></div>`}).join('');
+}
+
+function ticket(ps){
+ const f=ps.find(x=>x.kind==='prop'&&x.clv>2&&x.result==='WIN'&&x.fair)||ps.find(x=>x.clv>0&&x.fair);
+ if(!f)return;
+ $('t-sport').textContent=`${f.sport} · ${f.kind==='prop'?'player prop':'game line'}`;
+ $('t-bet').textContent=f.bet;$('t-book').textContent=f.book;$('t-price').textContent=f.price;
+ $('t-fair').textContent=am(f.fair);$('t-clv').textContent=sgn(f.clv)+'%';
+ $('t-bar').style.width=Math.min(100,f.edge/6*100)+'%';
+ $('t-gap').textContent=`About ${f.edge}% more than fair. The rule only bets gaps of 1% to 6%.`;
+ if(!f.close)return;
+ const a=parseInt(f.price.replace('−','-'),10),pd=a>0?1+a/100:1+100/-a,top=Math.max(pd,f.fair,f.close);
+ const bar=(n,d,o)=>`<div><span>${n}</span><span class="b${o?' o':''}" style="width:${((d-1)/(top-1)*100).toFixed(0)}%"></span><em>${esc(am(d).replace('-','−'))}</em></div>`;
+ $('move').innerHTML=bar('We bet at',pd,1)+bar('Fair at pick',f.fair)+bar('Fair at close',f.close);
+ $('m-cap').textContent=`${f.bet} (${f.sport}). By the start the market agreed with us: our price was ${f.clv}% better than the close. Bar length is the payout per dollar.`;
+}
+
+function render(r){
+ const s=r.summary,v=r.verdict;
+ $('f-clv').textContent=sgn(s.clv)+'%';$('f-n').textContent=s.valued;$('f-wl').textContent=`${s.wins}–${s.losses}`;
+ const st={'IN PROGRESS':'In progress','PASS':'Passed','NOT PROVEN':'Not proven','FAILED':'Failed'}[v.state]||v.state;
+ $('v-state').textContent=`${st}: ${v.n} of ${v.target}`;
+ $('v-bar').style.width=Math.min(100,v.n/v.target*100)+'%';
+ $('v-text').textContent=`Average beat of the close ${sgn(s.clv)}% (give or take ${s.pm}). Beat the close on ${s.beat_close} of ${s.valued}. Record ${s.wins}–${s.losses}, ${sgn(s.units)}u on ${s.risked}u risked.`;
+ $('r-title').textContent=v.state==='PASS'?'The rule beat the closing price: verdict passed'
+  :v.state==='FAILED'?'The rule failed against the closing price'
+  :v.state==='NOT PROVEN'?'Not proven after the full test'
+  :s.clv-s.pm>0?'Ahead of the closing price, with the verdict still to come'
+  :s.clv>0?'Ahead of the closing price so far, but not yet proven':'Behind the closing price so far';
+ $('c-sub').textContent=`Running average across ${s.valued} valued picks. Above the line means better prices than the market closed at.`;
+ const d=new Date(r.updated);$('updated').textContent='Updated '+d.toLocaleString([], {dateStyle:'medium',timeStyle:'short'});
+ all=r.picks;filters();rows();curve(r.curve);groups(r.groups);ticket(all);
+}
+
+fetch('record.json',{cache:'no-store'}).then(x=>x.json()).then(render).catch(()=>{$('updated').textContent='The live record could not be loaded. Figures above are from Dec 19, 2026.'});
+addEventListener('claude:export',e=>e.detail.setRows('#picks',all.map(x=>({Pick:x.bet,Game:x.matchup,Start:x.start,Sport:x.sport,Book:x.book,Price:x.price,Units:x.units,'Vs close':x.clv==null?'':x.clv+'%',Result:x.result}))));
+}
+</script>
+</body>
+</html>
