@@ -1,0 +1,89 @@
+id,picked_utc,posted_utc,x_post,start_utc,sport,kind,bet,matchup,book,price,fair_price,closing_fair_price,edge_pct,clv_pct,units,result,units_won
+0d21d,2026-12-16T15:40:03,,,2026-12-17T00:30:00,NCAAF,game,South Alabama Jaguars moneyline,Fresno State Bulldogs at South Alabama Jaguars,DraftKings,+154,+149,+128,1.9,11.3,0.3,LOSS,-0.3
+bd367,2026-12-16T15:40:03,,,2026-12-17T00:00:00,NCAAM,game,Toledo Rockets moneyline,Oakland Golden Grizzlies at Toledo Rockets,FanDuel,-213,-222,-217,1.7,0.5,0.9,WIN,0.42
+2789f,2026-12-16T15:40:03,,,2026-12-17T00:00:00,NCAAM,game,Elon Phoenix moneyline,Longwood Lancers at Elon Phoenix,FanDuel,-161,-167,-213,1.0,10.3,0.4,WIN,0.25
+09ff3,2026-12-16T20:00:03,,,2026-12-17T01:10:00,NBA,game,Chicago Bulls moneyline,Utah Jazz at Chicago Bulls,BetMGM,+105,+100,-104,2.3,4.7,0.55,WIN,0.58
+6cc00,2026-12-16T21:20:03,,,2026-12-17T00:10:00,NBA,prop,Trae Young Under 7.5 assists,Washington Wizards at Boston Celtics,BetMGM,+110,+108,+108,1.1,1.1,0.25,LOSS,-0.25
+231c7,2026-12-16T22:20:03,,,2026-12-17T01:10:00,NBA,prop,Giannis Antetokounmpo Under 12.5 rebounds,Miami Heat at Memphis Grizzlies,DraftKings,-128,-137,-137,2.8,3.0,0.9,LOSS,-0.9
+48063,2026-12-16T22:40:03,,,2026-12-17T01:40:00,NBA,prop,Fred VanVleet Under 5.5 assists,Milwaukee Bucks at Houston Rockets,DraftKings,+109,+105,-108,1.7,8.0,0.4,WIN,0.44
+bddb2,2026-12-16T23:00:03,,,2026-12-17T00:10:00,NBA,prop,Anthony Davis Under 10.5 rebounds,Washington Wizards at Boston Celtics,DraftKings,-123,-133,-130,3.4,2.3,1.05,LOSS,-1.05
+fe986,2026-12-16T23:00:03,,,2026-12-17T00:10:00,NBA,prop,AJ Dybantsa Over 16.5 points,Washington Wizards at Boston Celtics,DraftKings,-103,-105,-109,1.3,2.4,0.35,WIN,0.34
+6ac79,2026-12-16T23:00:03,,,2026-12-17T00:10:00,NBA,prop,Coby White Under 4.5 assists,Los Angeles Clippers at Charlotte Hornets,DraftKings,+100,-105,-105,2.8,2.8,0.7,WIN,0.7
+d64c2,2026-12-16T23:00:03,,,2026-12-17T00:10:00,NBA,prop,Jalen Suggs Under 4.5 rebounds,Cleveland Cavaliers at Orlando Magic,FanDuel,+102,+100,+104,1.2,-0.8,0.3,WIN,0.31
+1c50d,2026-12-16T23:00:03,,,2026-12-17T00:10:00,NBA,prop,Yaxel Lendeborg Over 4.5 assists,Golden State Warriors at Indiana Pacers,DraftKings,+121,+119,+131,1.0,-4.4,0.2,LOSS,-0.2
+8fdd9,2026-12-16T23:40:03,,,2026-12-17T02:40:00,NBA,prop,LaMelo Ball Over 6.5 assists,Los Angeles Lakers at Minnesota Timberwolves,BetMGM,+100,-108,-115,3.5,6.7,0.9,WIN,0.9
+b77b1,2026-12-16T23:40:03,,,2026-12-17T02:40:00,NBA,prop,Ayo Dosunmu Under 3.5 assists,Los Angeles Lakers at Minnesota Timberwolves,DraftKings,+109,+104,+132,2.5,-9.9,0.55,WIN,0.6
+e1550,2026-12-16T23:40:03,,,2026-12-17T02:40:00,NBA,prop,Jake LaRavia Under 6.5 points,Los Angeles Lakers at Minnesota Timberwolves,BetMGM,-115,-120,-135,2.4,7.3,0.7,WIN,0.61
+b5556,2026-12-16T23:40:03,,,2026-12-17T02:40:00,NBA,prop,Rudy Gobert Over 10.5 rebounds,Los Angeles Lakers at Minnesota Timberwolves,BetMGM,-120,-127,-127,2.1,2.1,0.6,LOSS,-0.6
+95bc0,2026-12-17T00:00:03,,,2026-12-17T01:10:00,NBA,prop,Cam Spencer Under 7.5 assists,Miami Heat at Memphis Grizzlies,DraftKings,-110,-115,-115,2.0,2.0,0.55,LOSS,-0.55
+137db,2026-12-17T00:00:03,,,2026-12-17T01:10:00,NBA,prop,Domantas Sabonis Under 11.5 points,Sacramento Kings at Oklahoma City Thunder,DraftKings,-111,-118,-118,2.6,2.6,0.7,LOSS,-0.7
+47367,2026-12-17T00:40:03,,,2026-12-17T01:40:00,NBA,prop,Brayden Burries Under 5.5 rebounds,Milwaukee Bucks at Houston Rockets,BetMGM,-105,-114,-118,3.8,5.4,1.0,WIN,0.95
+3a5b1,2026-12-17T15:00:06,,,2026-12-18T00:00:00,NCAAM,game,Wagner Seahawks moneyline,Manhattan Jaspers at Wagner Seahawks,FanDuel,-111,-114,-133,1.2,8.8,0.3,LOSS,-0.3
+91e4b,2026-12-17T21:20:07,,,2026-12-18T00:10:00,NBA,prop,Donovan Clingan Over 11.5 points,Portland Trail Blazers at Indiana Pacers,BetMGM,-105,-109,-109,1.8,1.5,0.45,LOSS,-0.45
+f02a8,2026-12-18T01:00:04,,,2026-12-18T02:10:00,NBA,prop,DeMar DeRozan Under 11.5 points,Atlanta Hawks at Denver Nuggets,DraftKings,+102,-106,-105,4.3,3.7,1.05,LOSS,-1.05
+c685b,2026-12-18T15:00:03,,,2026-12-19T01:10:00,NBA,game,Milwaukee Bucks moneyline,Phoenix Suns at Milwaukee Bucks,FanDuel,+220,+217,+247,1.1,-7.7,0.1,LOSS,-0.1
+f5228,2026-12-18T15:00:03,,,2026-12-18T21:30:00,NCAAM,game,Nevada Wolf Pack moneyline,Colorado St Rams at Nevada Wolf Pack,FanDuel,-189,-196,-185,1.5,-0.5,0.7,WIN,0.37
+1f643,2026-12-18T17:00:04,,,2026-12-18T23:30:00,NCAAM,game,Niagara Purple Eagles moneyline,Binghamton Bearcats at Niagara Purple Eagles,FanDuel,-137,-141,-161,1.4,7.0,0.5,LOSS,-0.5
+6766c,2026-12-18T21:00:04,,,2026-12-19T00:30:00,NCAAM,game,Miss Valley St Delta Devils +12.5,Miss Valley St Delta Devils at Tulane Green Wave,FanDuel,-102,-104,-112,1.0,4.9,0.25,WIN,0.25
+6ff0f,2026-12-18T21:40:04,,,2026-12-19T00:40:00,NBA,prop,Jaren Jackson Jr Over 10.5 points,Utah Jazz at Boston Celtics,BetMGM,-105,-108,-104,1.1,-0.4,0.3,WIN,0.28
+8434f,2026-12-18T21:40:04,,,2026-12-19T00:40:00,NBA,prop,Neemias Queta Under 7.5 rebounds,Utah Jazz at Boston Celtics,DraftKings,-127,-130,-133,1.1,2.0,0.35,WIN,0.28
+2b3bf,2026-12-18T21:40:04,,,2026-12-19T00:40:00,NBA,prop,Wendell Carter Jr Under 11.5 points,Orlando Magic at Brooklyn Nets,DraftKings,-101,-110,-127,4.3,11.0,1.1,VOID,0.0
+f46ac,2026-12-18T21:40:04,,,2026-12-19T00:40:00,NBA,prop,Mikel Brown Jr. Under 16.5 points,Orlando Magic at Brooklyn Nets,DraftKings,-110,-112,+103,1.1,-6.1,0.3,LOSS,-0.3
+fffe9,2026-12-18T22:00:04,,,2026-12-19T00:10:00,NBA,game,Washington Wizards moneyline,New York Knicks at Washington Wizards,FanDuel,+240,+235,+308,1.5,-16.6,0.15,WIN,0.36
+2cfe2,2026-12-18T22:20:07,,,2026-12-19T01:10:00,NBA,prop,Fred VanVleet Under 5.5 assists,Houston Rockets at Memphis Grizzlies,DraftKings,-139,-149,-154,3.1,4.1,1.1,LOSS,-1.1
+347be,2026-12-18T22:20:07,,,2026-12-19T01:10:00,NBA,prop,Brook Lopez Under 9.5 points,Los Angeles Clippers at Miami Heat,BetMGM,+100,-104,-104,2.1,1.9,0.5,WIN,0.5
+47047,2026-12-18T22:20:07,,,2026-12-19T01:10:00,NBA,prop,Brandon Ingram Under 5.5 rebounds,Los Angeles Clippers at Miami Heat,DraftKings,-128,-132,-137,1.3,2.6,0.4,WIN,0.31
+e4c12,2026-12-18T22:20:07,,,2026-12-19T01:10:00,NBA,prop,Rudy Gobert Over 8.5 points,Los Angeles Lakers at Minnesota Timberwolves,BetMGM,-110,-114,-103,1.5,-3.1,0.4,WIN,0.36
+ef7a8,2026-12-18T22:20:07,,,2026-12-19T01:10:00,NBA,prop,Austin Reaves Under 4.5 rebounds,Los Angeles Lakers at Minnesota Timberwolves,BetMGM,-135,-139,-133,1.0,-0.8,0.35,LOSS,-0.35
+4d049,2026-12-18T22:20:07,,,2026-12-19T01:10:00,NBA,prop,Zion Williamson Over 5.5 rebounds,Sacramento Kings at New Orleans Pelicans,BetMGM,-110,-115,-118,2.4,3.3,0.65,WIN,0.59
+aace6,2026-12-18T22:20:07,,,2026-12-19T01:10:00,NBA,prop,De'Andre Hunter Under 4.5 rebounds,Sacramento Kings at New Orleans Pelicans,BetMGM,-110,-112,-115,1.1,2.4,0.3,LOSS,-0.3
+17ffa,2026-12-18T23:00:04,,,2026-12-19T00:10:00,NBA,prop,Allen Graves Under 9.5 points,Golden State Warriors at Toronto Raptors,DraftKings,-104,-111,+100,3.3,-2.0,0.85,LOSS,-0.85
+7f198,2026-12-18T23:00:04,,,2026-12-19T00:10:00,NBA,prop,Alex Sarr Over 5.5 rebounds,New York Knicks at Washington Wizards,BetMGM,-110,-125,-167,5.8,19.4,1.6,LOSS,-1.6
+ff072,2026-12-18T23:00:04,,,2026-12-19T00:10:00,NBA,prop,Karl-Anthony Towns Over 3.5 assists,New York Knicks at Washington Wizards,DraftKings,-123,-137,-116,4.6,-2.6,1.4,WIN,1.13
+96742,2026-12-18T23:00:04,,,2026-12-19T00:10:00,NBA,prop,Jalen Brunson Over 6.5 assists,New York Knicks at Washington Wizards,DraftKings,-103,-109,+107,2.7,-5.0,0.7,LOSS,-0.7
+26161,2026-12-18T23:00:04,,,2026-12-19T00:10:00,NBA,prop,Trae Young Over 16.5 points,New York Knicks at Washington Wizards,DraftKings,-102,-105,-128,1.5,11.0,0.4,LOSS,-0.4
+f5ddc,2026-12-18T23:40:04,,,2026-12-19T00:40:00,NBA,game,Brooklyn Nets +3.5,Orlando Magic at Brooklyn Nets,BetMGM,+100,-103,-106,1.7,2.9,0.4,LOSS,-0.4
+fd9ff,2026-12-18T23:40:04,,,2026-12-19T00:40:00,NBA,prop,Desmond Bane Over 3.5 assists,Orlando Magic at Brooklyn Nets,DraftKings,-105,-108,-109,1.1,1.4,0.3,WIN,0.28
+f14c3,2026-12-18T23:40:04,,,2026-12-19T00:40:00,NBA,prop,Ausar Thompson Under 5.5 assists,Cleveland Cavaliers at Detroit Pistons,BetMGM,+105,+101,+100,1.9,2.5,0.45,WIN,0.47
+57b02,2026-12-19T00:00:04,,,2026-12-19T01:10:00,NBA,prop,Dylan Harper Under 4.5 assists,Chicago Bulls at San Antonio Spurs,BetMGM,+115,+108,+107,3.6,4.0,0.8,WIN,0.92
+3b5c9,2026-12-19T00:00:04,,,2026-12-19T01:10:00,NBA,prop,Victor Wembanyama Under 12.5 rebounds,Chicago Bulls at San Antonio Spurs,BetMGM,-115,-123,-123,3.3,3.3,0.65,LOSS,-0.65
+10aa3,2026-12-19T15:00:06,,,2026-12-19T21:00:00,NCAAM,game,Drexel Dragons moneyline,Albany Great Danes at Drexel Dragons,FanDuel,-345,-385,-370,2.6,1.9,2.25,WIN,0.65
+872d3,2026-12-19T15:00:06,,,2026-12-19T17:00:00,NCAAM,game,Georgetown Hoyas moneyline,Seton Hall Pirates at Georgetown Hoyas,FanDuel,-133,-139,-135,1.8,0.8,0.6,LOSS,-0.6
+d8bc5,2026-12-19T15:00:06,,,2026-12-19T23:00:00,NCAAM,game,UT-Arlington Mavericks moneyline,North Florida Ospreys at UT-Arlington Mavericks,FanDuel,-345,-370,-385,1.8,2.2,1.5,LOSS,-1.5
+7ce64,2026-12-19T15:00:06,,,2026-12-20T00:00:00,NCAAM,game,Utah Utes moneyline,Sam Houston St Bearkats at Utah Utes,FanDuel,-189,-196,-200,1.4,2.3,0.65,LOSS,-0.65
+2a9d3,2026-12-19T15:00:06,,,2026-12-19T17:00:00,NCAAM,game,South Dakota Coyotes moneyline,Chicago St Cougars at South Dakota Coyotes,FanDuel,-345,-370,-370,1.4,1.4,1.25,WIN,0.36
+5c17f,2026-12-19T17:00:04,,,2026-12-19T21:30:00,NCAAM,game,Virginia Tech Hokies moneyline,Virginia Tech Hokies at UCF Knights,FanDuel,-133,-139,-152,1.5,5.2,0.5,WIN,0.38
+588cc,2026-12-19T17:00:04,,,2026-12-19T19:00:00,NCAAM,game,West Georgia Wolves moneyline,West Florida Argonauts at West Georgia Wolves,FanDuel,-204,-213,-233,1.4,4.1,0.7,WIN,0.34
+8202f,2026-12-19T17:00:04,,,2026-12-19T18:00:00,NCAAM,game,Maryland Terrapins moneyline,South Carolina Gamecocks at Maryland Terrapins,FanDuel,-175,-182,-185,1.1,2.2,0.5,LOSS,-0.5
+c5f48,2026-12-19T17:20:05,,,2026-12-19T22:30:00,NCAAM,game,Purdue Boilermakers moneyline,Colorado Buffaloes at Purdue Boilermakers,FanDuel,-238,-250,-256,1.5,2.1,0.9,WIN,0.38
+66b34,2026-12-19T17:40:04,,,2026-12-19T18:00:00,NCAAM,game,Pennsylvania Quakers moneyline,Monmouth Hawks at Pennsylvania Quakers,FanDuel,-333,-357,,1.3,,1.1,WIN,0.33
+36e54,2026-12-19T21:20:04,,,2026-12-20T00:10:00,NBA,prop,Nickeil Alexander-Walker Under 3.5 rebounds,Orlando Magic at Atlanta Hawks,BetMGM,-115,-119,-120,1.4,2.0,0.4,LOSS,-0.4
+5364b,2026-12-19T21:20:04,,,2026-12-20T00:10:00,NBA,prop,Jalen Suggs Under 5.5 assists,Orlando Magic at Atlanta Hawks,DraftKings,-103,-106,-106,1.4,1.6,0.35,WIN,0.34
+5667c,2026-12-19T21:20:04,,,2026-12-20T00:10:00,NBA,prop,Corey Kispert Over 12.5 points,Orlando Magic at Atlanta Hawks,BetMGM,+100,-102,-104,1.2,2.1,0.3,WIN,0.3
+c4317,2026-12-19T22:00:04,,,2026-12-19T23:10:00,NBA,prop,Deni Avdija Under 6.5 assists,Portland Trail Blazers at Charlotte Hornets,BetMGM,-149,-156,-156,2.1,1.7,0.8,LOSS,-0.8
+743b8,2026-12-19T22:20:04,,,2026-12-20T01:20:00,NFL,prop,D'Andre Swift Under 2.5 receptions,Chicago Bears at Buffalo Bills,DraftKings,-108,-111,-112,1.8,2.2,0.5,LOSS,-0.5
+ca48e,2026-12-19T22:20:04,,,2026-12-20T01:10:00,NBA,prop,Josh Giddey Over 8.5 assists,Chicago Bulls at Dallas Mavericks,BetMGM,-105,-110,+110,1.9,-7.2,0.5,LOSS,-0.5
+b733e,2026-12-19T23:20:04,,,2026-12-20T02:10:00,NBA,prop,Austin Reaves Under 28.5 points,Los Angeles Lakers at Denver Nuggets,DraftKings,-111,-115,-112,1.8,0.6,0.5,WIN,0.45
+9e0a8,2026-12-20T00:00:04,,,2026-12-20T01:10:00,NBA,prop,Zaccharie Risacher Over 10.5 points,Chicago Bulls at Dallas Mavericks,DraftKings,-102,-104,-112,1.1,4.5,0.25,WIN,0.25
+2869a,2026-12-20T15:00:05,,,2026-12-20T21:05:00,NFL,game,Arizona Cardinals moneyline,New York Jets at Arizona Cardinals,FanDuel,+205,+200,+190,1.7,5.2,0.2,OPEN,
+6c852,2026-12-20T15:00:05,,,2026-12-20T18:00:00,NFL,prop,Rico Dowdle Over 1.5 receptions,Baltimore Ravens at Pittsburgh Steelers,FanDuel,-108,-111,-110,1.5,1.2,0.4,WIN,0.37
+49a84,2026-12-20T15:00:05,,,2026-12-20T18:00:00,NFL,prop,Harold Fannin Jr. Under 4.5 receptions,Cleveland Browns at New York Giants,BetMGM,+120,+117,+111,1.6,4.0,0.35,LOSS,-0.35
+1b11f,2026-12-20T15:00:05,,,2026-12-21T02:00:00,NCAAM,game,UTEP Miners moneyline,Howard Bison at UTEP Miners,FanDuel,-278,-286,,1.0,,0.75,OPEN,
+61502,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Justice Hill Under 2.5 receptions,Baltimore Ravens at Pittsburgh Steelers,DraftKings,+126,+121,+124,2.4,0.8,0.45,LOSS,-0.45
+87195,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Kevin Coleman Jr. Under 1.5 receptions,Miami Dolphins at Green Bay Packers,DraftKings,+117,+111,+114,2.9,1.5,0.6,LOSS,-0.6
+9335b,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Chris Bell Over 2.5 receptions,Miami Dolphins at Green Bay Packers,FanDuel,+134,+130,+141,1.7,-2.9,0.3,WIN,0.4
+67064,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Josh Jacobs Over 65.5 rushing yards,Miami Dolphins at Green Bay Packers,FanDuel,-114,-118,,1.4,,0.4,WIN,0.35
+70efb,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Tank Dell Under 2.5 receptions,Jacksonville Jaguars at Houston Texans,BetMGM,+115,+109,+114,2.7,0.4,0.6,LOSS,-0.6
+68dba,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Laquon Treadwell Under 2.5 receptions,Indianapolis Colts at Tennessee Titans,DraftKings,-122,-132,-130,3.3,3.0,1.0,WIN,0.82
+fcd99,2026-12-20T17:20:03,,,2026-12-21T03:00:00,NCAAM,game,Hawai'i Rainbow Warriors moneyline,UC Irvine Anteaters at Hawai'i Rainbow Warriors,FanDuel,-110,-112,,1.0,,0.3,OPEN,
+22626,2026-12-20T17:40:03,,,2026-12-20T18:00:00,NFL,prop,Caleb Douglas Under 3.5 receptions,Miami Dolphins at Green Bay Packers,DraftKings,+114,+110,,1.8,,0.4,WIN,0.46
+c7097,2026-12-20T17:40:03,,,2026-12-20T18:00:00,NFL,prop,Jaylen Wright Under 1.5 receptions,Miami Dolphins at Green Bay Packers,DraftKings,-156,-164,,1.7,,0.65,WIN,0.42
+091b6,2026-12-20T17:40:03,,,2026-12-20T18:05:00,NFL,prop,Tyrone Tracy Jr. Over 1.5 receptions,Cleveland Browns at New York Giants,DraftKings,+148,+144,+147,1.6,0.6,0.25,LOSS,-0.25
+c3e96,2026-12-20T18:20:03,,,2026-12-20T21:10:00,NBA,prop,Cedric Coward Under 7.5 rebounds,Phoenix Suns at Memphis Grizzlies,BetMGM,+105,+103,+103,1.0,1.0,0.25,OPEN,
+5e1c4,2026-12-20T19:40:03,,,2026-12-20T20:40:00,NBA,prop,Fred VanVleet Over 4.5 assists,Houston Rockets at Toronto Raptors,BetMGM,-130,-139,-139,2.7,2.7,0.9,OPEN,
+1f06d,2026-12-20T19:40:03,,,2026-12-20T20:40:00,NBA,prop,Jabari Smith Jr Under 6.5 rebounds,Houston Rockets at Toronto Raptors,BetMGM,-125,-128,-127,1.1,0.6,0.35,OPEN,
+2d1c4,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Jaren Jackson Jr Over 11.5 points,Utah Jazz at Cleveland Cavaliers,DraftKings,-122,-127,,1.6,,0.5,OPEN,
+db686,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Domantas Sabonis Over 11.5 rebounds,Sacramento Kings at Miami Heat,DraftKings,-108,-114,,2.6,,0.7,OPEN,
+0634a,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Darius Acuff Jr. Under 24.5 points,Sacramento Kings at Miami Heat,BetMGM,-118,-123,,2.0,,0.6,OPEN,
+bb648,2026-12-20T21:20:03,,,2026-12-21T00:10:00,NBA,prop,Michael Porter Jr. Over 17.5 points,San Antonio Spurs at New Orleans Pelicans,FanDuel,+100,-102,,1.2,,0.3,OPEN,
+c7e3c,2026-12-20T22:20:03,2026-12-20T22:25:05+00:00,https://x.com/tidbitsbets/status/2134777131699757551,2026-12-21T01:10:00,NBA,prop,Daniss Jenkins Under 3.5 rebounds,Detroit Pistons at Boston Celtics,BetMGM,-125,-130,,1.8,,0.55,OPEN,

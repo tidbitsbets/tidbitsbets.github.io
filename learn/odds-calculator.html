@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free odds calculator: fair price and edge | TIDBITS</title><meta name="description" content="Find the fair price of any bet by removing the sharp book&#x27;s margin (power method), then see if your sportsbook&#x27;s price beats it. Edge, verdict and a quarter-Kelly stake.">
+<link rel="canonical" href="https://tidbitsbets.github.io/learn/odds-calculator.html"><link rel="icon" type="image/png" href="../favicon.png">
+<meta property="og:type" content="article"><meta property="og:url" content="https://tidbitsbets.github.io/learn/odds-calculator.html">
+<meta property="og:title" content="Free odds calculator: fair price and edge"><meta property="og:description" content="Find the fair price of any bet by removing the sharp book&#x27;s margin (power method), then see if your sportsbook&#x27;s price beats it. Edge, verdict and a quarter-Kelly stake.">
+<meta property="og:image" content="https://tidbitsbets.github.io/og.png"><meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@800;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);
+--mute:light-dark(#4a5d75,#9fb3c8);--sky:light-dark(#4fb3e8,#123a5c);--skyink:light-dark(#0b2440,#eaf6ff);
+--pale:light-dark(#eaf5fc,#102236);--line:light-dark(#d5e4ef,#1f3650);--org:#ff7a1a;--orgink:light-dark(#b84d00,#ff9a4d)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+nav{background:var(--sky);color:var(--skyink);padding:10px max(5vw,16px)}
+nav .w{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav a{color:inherit;font-weight:600;text-decoration:none}nav .logo{line-height:0}
+main{max-width:760px;margin:0 auto;padding:40px max(5vw,16px) 30px}
+h1,h2{font-family:Outfit,Inter,sans-serif;font-weight:800;line-height:1.1}h1{font-size:clamp(34px,5vw,48px);margin:.2em 0 .3em}
+h2{font-size:26px;margin:1.6em 0 .4em}.kick{font:700 13px Inter;letter-spacing:2px;color:var(--orgink)}
+.lede{font-size:20px;color:var(--mute)}a{color:var(--orgink)}
+.box{background:var(--pale);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:1.2em 0}
+.big{font:800 44px Outfit;color:var(--orgink);line-height:1}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--mute)}
+.list a{display:block;padding:16px 20px;border:1px solid var(--line);border-radius:14px;margin:12px 0;text-decoration:none;color:var(--ink)}
+.list a b{display:block;font:800 22px Outfit}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:10px}@media(max-width:560px){.g{grid-template-columns:1fr}}
+label{font-size:14px;font-weight:600;color:var(--mute);display:block}
+input{display:block;width:100%;margin-top:4px;font:600 20px Inter;padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus{outline:none;border-color:var(--org)}.hint{font-size:14px;color:var(--mute);margin:4px 0 0}
+#out table{margin:0}#out td{padding:6px 4px}.list a span{color:var(--mute)}
+footer{max-width:760px;margin:0 auto;padding:20px max(5vw,16px) 50px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+</style></head><body>
+<nav><div class="w"><a class="logo" href="../" aria-label="TIDBITS home"><svg xmlns='http://www.w3.org/2000/svg' width='110' height='47' viewBox='0 0 110.0 46.6' role='img' aria-label='TIDBITS'><defs><mask id='tk1'><rect x='0.0' y='0.0' width='110' height='44' rx='4.84' fill='#fff'/><circle cx='0.0' cy='28.16' r='3.74' fill='#000'/><circle cx='110.0' cy='28.16' r='3.74' fill='#000'/></mask></defs><g transform='rotate(0.0 55.0 23.32)'><g transform='translate(0 2.6399999999999997)'><rect x='0.0' y='0.0' width='110' height='44' fill='#10223a' mask='url(#tk1)'/></g><g mask='url(#tk1)'><rect x='0.0' y='0.0' width='110' height='44' fill='#fff'/><rect x='0.0' y='28.16' width='110' height='15.84' fill='#ff7a1a'/></g><line x1='5.236' y1='28.16' x2='104.764' y2='28.16' stroke='#10223a' stroke-width='1.5' stroke-dasharray='2.2 1.8'/><text x='55.0' y='20.7328' text-anchor='middle' font-family='Outfit,sans-serif' font-weight='900' font-size='18.5' fill='#10223a' textLength='88.0' lengthAdjust='spacingAndGlyphs'>TIDBITS</text><text x='55.0' y='38.139199999999995' text-anchor='middle' font-family='Inter,sans-serif' font-weight='700' font-size='5.7' fill='#fff' textLength='77.0' lengthAdjust='spacing'>BEAT THE CLOSE</text></g></svg></a>
+<span><a href="../learn/">Learn</a> &nbsp; <a href="../#record">Record</a></span></div></nav>
+<main><div class="kick">LEARN</div><h1>Free odds calculator: fair price and edge</h1><p class='lede'>Is your price better than fair?</p>
+<p>Paste a sharp book's prices for both sides of a bet, then the price your sportsbook offers. The calculator removes
+the sharp book's margin to find the fair price, and tells you whether your price beats it. Same math as every
+TIDBITS pick.</p>
+<form id="calc" class="box" onsubmit="return false">
+<div class="g"><label>Sharp price, side A<input id="a" value="-110" inputmode="text"></label>
+<label>Sharp price, side B<input id="b" value="-110" inputmode="text"></label></div>
+<div class="g"><label>Your book's price on side A<input id="y" value="+105" inputmode="text"></label>
+<label>Bankroll (optional, for stake)<input id="br" value="" placeholder="e.g. 1000" inputmode="decimal"></label></div>
+<p class="hint">American (−110, +150) or decimal (1.91, 2.50) odds both work.</p>
+</form>
+<div id="out" class="box" aria-live="polite"></div>
+<h2>How it works</h2>
+<p><b>1. Remove the margin.</b> At −110 / −110 the two sides imply 52.4% + 52.4% = 104.8%. The extra 4.8% is the
+book's margin. We remove it with the <i>power method</i>: raise both implied probabilities to the same power so
+they add up to exactly 100%. It shaves a little more off longshots than favourites, which matches how margins
+are usually spread.</p>
+<p><b>2. Compare.</b> Edge = your decimal odds × fair probability − 1. Positive means your price is better than
+fair.</p>
+<p><b>3. Decide.</b> Our rule bets edges from 1% to 6%. Below 1% the gap is too thin to trust; above 6% it's almost
+always a stale or wrong quote, not a gift. We also want at least two sharp sources to agree before calling a price
+fair: one alone found about no value in our tests. <a href="what-is-a-sharp-book.html">More on sharp books.</a></p>
+<p><b>4. Size it.</b> The stake shown is quarter-Kelly, capped at 5% of bankroll: small on purpose, because even a
+real edge loses often.</p>
+<script>
+const P=s=>{s=String(s).trim().replace('\u2212','-');if(!s)return NaN;const v=parseFloat(s);if(isNaN(v))return NaN;
+ if(/^[+-]/.test(s)||Math.abs(v)>=100){if(Math.abs(v)<100)return NaN;return v>0?1+v/100:1+100/-v}return v>1?v:NaN};
+const A=d=>d>=1.99995?'+'+Math.round((d-1)*100):'\u2212'+Math.round(100/(d-1));
+function devig(d1,d2){const q1=1/d1,q2=1/d2;let lo=0.2,hi=20;for(let i=0;i<60;i++){const k=(lo+hi)/2;
+ if(q1**k+q2**k>1)lo=k;else hi=k}return q1**((lo+hi)/2)}
+function run(){const a=P(a_.value),b=P(b_.value),y=P(y_.value),br=parseFloat(br_.value),o=out;
+ if(!(a&&b&&y)){o.innerHTML='Enter all three prices.';return}
+ const margin=1/a+1/b-1,p=devig(a,b),fair=1/p,edge=y*p-1;
+ let verdict;if(edge>0.06)verdict='Above 6%: almost always a stale or wrong quote. Check the price before trusting it.';
+ else if(edge>=0.01)verdict='<b>In our window (1% to 6%).</b> Under our rule, this is a bet.';
+ else if(edge>0)verdict='Better than fair, but under 1%: too thin to trust. Pass.';
+ else verdict='Worse than fair. Pass.';
+ const k=Math.min(Math.max(0.25*edge/(y-1),0),0.05);
+ o.innerHTML=`<div class="big">${edge>=0?'+':'\u2212'}${Math.abs(edge*100).toFixed(1)}%</div><p style="margin:.3em 0 .8em">edge vs fair</p>
+ <table><tbody><tr><td>Sharp book's margin</td><td>${(margin*100).toFixed(1)}%</td></tr>
+ <tr><td>Fair chance, side A</td><td>${(p*100).toFixed(1)}%</td></tr>
+ <tr><td>Fair price, side A</td><td>${A(fair)} (${fair.toFixed(2)})</td></tr>
+ <tr><td>Your price</td><td>${A(y)} (${y.toFixed(2)})</td></tr>
+ ${edge>=0.01&&edge<=0.06?`<tr><td>Quarter-Kelly stake</td><td>${(k*100).toFixed(1)}% of bankroll${br>0?' = '+(br*k).toFixed(2):''}</td></tr>`:''}
+ </tbody></table><p style="margin:.6em 0 0">${verdict}</p>`}
+const a_=document.getElementById('a'),b_=document.getElementById('b'),y_=document.getElementById('y'),br_=document.getElementById('br'),out=document.getElementById('out');
+document.getElementById('calc').addEventListener('input',run);run();
+</script>
+</main>
+<footer><b>21+ only. Gambling problem? Call 1-800-GAMBLER</b> (1-800-426-2537).
+For information only, not financial advice. TIDBITS results are paper results. We take no affiliate money from
+sportsbooks.</footer><script>fetch('../record.json',{cache:'no-store'}).then(r=>r.json()).then(r=>{const s=r.summary;
+document.querySelectorAll('[data-live]').forEach(e=>{const k=e.dataset.live;
+e.textContent=k==='clv'?(s.clv>0?'+':'')+s.clv.toFixed(1)+'%':k==='pm'?s.pm.toFixed(1):k==='n'?s.valued:
+k==='beat'?s.beat_close:k==='target'?r.verdict.target:''})}).catch(()=>{})</script></body></html>
