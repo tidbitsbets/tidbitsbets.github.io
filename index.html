@@ -130,6 +130,7 @@ td.r,th.r{text-align:right;white-space:nowrap}
 td small{display:block;color:var(--mute);font-size:13px}
 .more{margin-top:12px}
 .updated{font-size:13px;color:var(--mute);margin-top:10px}
+.rcpt{color:var(--orgink);font-weight:600;text-decoration:none}.rcpt:hover{text-decoration:underline}
 
 /* lab */
 .lab .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:3px solid var(--ink)}
@@ -231,7 +232,7 @@ footer p{max-width:none;margin:0 0 .6em}
  <div class="vhead">
   <div>
    <h2 id="r-title">Ahead of the closing price so far, but not yet proven</h2>
-   <p class="lede" style="margin:0">Every pick the system has made, straight from the ledger. Paper stakes, in units (1u = 1% of bankroll).</p>
+   <p class="lede" style="margin:0">Every pick the system has made, straight from the ledger. Paper stakes, in units (1u = 1% of bankroll). Each pick's <b>receipt</b> links to the X post that announced it, so you can check it went out before the game.</p>
   </div>
   <div class="verdict">
    <div class="state" id="v-state">In progress</div>
@@ -305,9 +306,15 @@ $('cards').innerHTML=LAB.map(c=>`<div class="card"><div class="big">${esc(c.big)
 
 let all=[],sport='All',shown=25;
 const label={WIN:'Won',LOSS:'Lost',PUSH:'Push',VOID:'Void',OPEN:'Open'};
+function receipt(x){
+ if(!x.post)return '';
+ const m=Math.round((new Date(x.start_utc)-new Date(x.posted_utc))/60000);
+ const lead=m>=60?`${Math.floor(m/60)}h ${m%60}m`:`${m}m`;
+ return `<small><a class="rcpt" href="https://x.com/tidbitsbets/status/${encodeURIComponent(x.post)}" rel="noopener">Receipt: posted ${esc(lead)} before the start ↗</a></small>`;
+}
 function rows(){
  const list=all.filter(x=>sport==='All'||x.sport===sport);
- $('picks').tBodies[0].innerHTML=list.slice(0,shown).map(x=>`<tr><td>${esc(x.bet)}<small>${esc(x.matchup)} · ${esc(x.start)}</small></td><td>${esc(x.sport)}</td><td>${esc(x.book)}</td><td class="r">${esc(x.price)}<small>${esc(x.units)}u</small></td><td class="r">${x.clv==null?'':esc(sgn(x.clv)+'%')}</td><td class="r"><span class="res ${esc(x.result)}">${esc(label[x.result]||x.result)}</span>${x.units_won==null?'':`<small>${esc(sgn(x.units_won))}u</small>`}</td></tr>`).join('');
+ $('picks').tBodies[0].innerHTML=list.slice(0,shown).map(x=>`<tr><td>${esc(x.bet)}<small>${esc(x.matchup)} · ${esc(x.start)}</small>${receipt(x)}</td><td>${esc(x.sport)}</td><td>${esc(x.book)}</td><td class="r">${esc(x.price)}<small>${esc(x.units)}u</small></td><td class="r">${x.clv==null?'':esc(sgn(x.clv)+'%')}</td><td class="r"><span class="res ${esc(x.result)}">${esc(label[x.result]||x.result)}</span>${x.units_won==null?'':`<small>${esc(sgn(x.units_won))}u</small>`}</td></tr>`).join('');
  $('more').hidden=list.length<=shown;
 }
 function filters(){
