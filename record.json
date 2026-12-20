@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:25+00:00",
+ "updated": "2026-12-20T23:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 91,
@@ -7,11 +7,11 @@
   "clv": 2.1,
   "pm": 1.1,
   "beat_close": 64,
-  "wins": 41,
+  "wins": 42,
   "losses": 37,
   "pushes": 0,
-  "units": -3.1,
-  "risked": 47.2,
+  "units": -2.9,
+  "risked": 47.5,
   "clv_exact": 2.0837,
   "pm_exact": 1.1189
  },
@@ -28,11 +28,11 @@
    "clv": 2.1,
    "pm": 1.4,
    "beat_close": 38,
-   "wins": 23,
+   "wins": 24,
    "losses": 22,
    "pushes": 0,
-   "units": -3.0,
-   "risked": 26.8,
+   "units": -2.8,
+   "risked": 27.1,
    "clv_exact": 2.058,
    "pm_exact": 1.4137
   },
@@ -214,7 +214,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2134792232343363934",
+   "posted_utc": "2026-12-20T23:25:05+00:00"
   },
   {
    "id": "0e248",
@@ -428,8 +430,8 @@
    "start_utc": "2026-12-20T21:10:00+00:00",
    "picked_utc": "2026-12-20T18:20:03.646025+00:00",
    "clv": 1.0,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.26,
    "note": "Stats agree: we project 7.1 rebounds in 30 minutes (recent average 7.7 in 30), 59% to go under.\nInjuries: Memphis Grizzlies: injury report not in yet. Phoenix Suns: injury report not in yet."
   },
   {
