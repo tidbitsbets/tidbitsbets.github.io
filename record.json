@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-20T23:05+00:00",
+ "updated": "2026-12-20T23:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 90,
-  "valued": 77,
+  "picks": 91,
+  "valued": 80,
   "clv": 2.1,
   "pm": 1.1,
-  "beat_close": 62,
-  "wins": 40,
-  "losses": 36,
+  "beat_close": 64,
+  "wins": 41,
+  "losses": 37,
   "pushes": 0,
-  "units": -2.5,
-  "risked": 46.0,
-  "clv_exact": 2.0532,
-  "pm_exact": 1.1136
+  "units": -3.1,
+  "risked": 47.2,
+  "clv_exact": 2.0837,
+  "pm_exact": 1.1189
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 77,
+  "n": 80,
   "target": 150
  },
  "groups": [
   {
    "name": "NBA props",
    "picks": 53,
-   "valued": 47,
-   "clv": 2.0,
+   "valued": 50,
+   "clv": 2.1,
    "pm": 1.4,
-   "beat_close": 36,
-   "wins": 22,
-   "losses": 21,
+   "beat_close": 38,
+   "wins": 23,
+   "losses": 22,
    "pushes": 0,
-   "units": -2.4,
-   "risked": 25.6,
-   "clv_exact": 2.0064,
-   "pm_exact": 1.4004
+   "units": -3.0,
+   "risked": 26.8,
+   "clv_exact": 2.058,
+   "pm_exact": 1.4137
   },
   {
    "name": "NCAAM games",
@@ -68,7 +68,7 @@
   },
   {
    "name": "NBA games",
-   "picks": 5,
+   "picks": 6,
    "valued": 4,
    "clv": -4.2,
    "pm": 9.9,
@@ -189,9 +189,33 @@
   2.08,
   2.06,
   2.07,
-  2.05
+  2.05,
+  2.18,
+  2.07,
+  2.08
  ],
  "picks": [
+  {
+   "id": "48df8",
+   "sport": "NBA",
+   "kind": "game",
+   "bet": "Milwaukee Bucks moneyline",
+   "matchup": "Golden State Warriors at Milwaukee Bucks",
+   "book": "FanDuel",
+   "price": "+164",
+   "fair": 2.58,
+   "close": null,
+   "edge": 2.4,
+   "sources": "BetOnline, Pinnacle, the betting exchanges",
+   "units": 0.35,
+   "start": "Dec 20, 8:10 PM ET",
+   "start_utc": "2026-12-21T01:10:00+00:00",
+   "picked_utc": "2026-12-20T23:20:03.542311+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
   {
    "id": "0e248",
    "sport": "NBA",
@@ -211,7 +235,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2134787201934213322",
+   "posted_utc": "2026-12-20T23:05:06+00:00"
   },
   {
    "id": "37c46",
@@ -232,7 +258,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 6.1 assists in 34 minutes (recent average 5.6 in 34), 46% to go under.\nInjuries: Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins out. Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren, Alex Caruso, Cason Wallace, Jaylin Williams out."
+   "note": "Stats do NOT agree: we project 6.1 assists in 34 minutes (recent average 5.6 in 34), 46% to go under.\nInjuries: Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins out. Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren, Alex Caruso, Cason Wallace, Jaylin Williams out.",
+   "post": "2134787201934213322",
+   "posted_utc": "2026-12-20T23:05:06+00:00"
   },
   {
    "id": "c7e3c",
@@ -287,14 +315,14 @@
    "book": "DraftKings",
    "price": "-122",
    "fair": 1.79,
-   "close": null,
+   "close": 1.63,
    "edge": 1.6,
    "sources": "BetOnline, Pinnacle",
    "units": 0.5,
    "start": "Dec 20, 6:10 PM ET",
    "start_utc": "2026-12-20T23:10:00+00:00",
    "picked_utc": "2026-12-20T20:20:04.203816+00:00",
-   "clv": null,
+   "clv": 11.8,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats agree: we project 15.9 points in 21 minutes (recent average 17.9 in 25), 70% to go over.\nInjuries: Cleveland Cavaliers: injury report not in yet. Utah Jazz: Darryn Peterson, Josh Green out."
@@ -308,14 +336,14 @@
    "book": "DraftKings",
    "price": "-108",
    "fair": 1.88,
-   "close": null,
+   "close": 2.06,
    "edge": 2.6,
    "sources": "BetOnline, Pinnacle",
    "units": 0.7,
    "start": "Dec 20, 6:10 PM ET",
    "start_utc": "2026-12-20T23:10:00+00:00",
    "picked_utc": "2026-12-20T20:20:04.203816+00:00",
-   "clv": null,
+   "clv": -6.2,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats agree: we project 12.3 rebounds in 30 minutes (recent average 12.5 in 29), 55% to go over.\nInjuries: Miami Heat: injury report not in yet. Sacramento Kings: injury report not in yet."
@@ -329,14 +357,14 @@
    "book": "BetMGM",
    "price": "-118",
    "fair": 1.81,
-   "close": null,
+   "close": 1.8,
    "edge": 2.0,
    "sources": "BetOnline, Pinnacle",
    "units": 0.6,
    "start": "Dec 20, 6:10 PM ET",
    "start_utc": "2026-12-20T23:10:00+00:00",
    "picked_utc": "2026-12-20T20:20:04.203816+00:00",
-   "clv": null,
+   "clv": 3.0,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats do NOT agree: we project 25.3 points in 36 minutes (recent average 24.0 in 37), 50% to go under.\nInjuries: Miami Heat: injury report not in yet. Sacramento Kings: injury report not in yet."
@@ -358,8 +386,8 @@
    "start_utc": "2026-12-20T20:40:00+00:00",
    "picked_utc": "2026-12-20T19:40:03.593430+00:00",
    "clv": 2.7,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.9,
    "note": "Stats do NOT agree: we project 5.2 assists in 29 minutes (recent average 6.1 in 29), 56% to go over.\nInjuries: Toronto Raptors: Scottie Barnes, Kawhi Leonard, Jakob Poeltl out. Houston Rockets: no key players out."
   },
   {
@@ -379,8 +407,8 @@
    "start_utc": "2026-12-20T20:40:00+00:00",
    "picked_utc": "2026-12-20T19:40:03.593430+00:00",
    "clv": 0.6,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.28,
    "note": "Stats do NOT agree: we project 6.4 rebounds in 31 minutes (recent average 6.8 in 31), 55% to go under.\nInjuries: Toronto Raptors: Scottie Barnes, Kawhi Leonard, Jakob Poeltl out. Houston Rockets: no key players out."
   },
   {

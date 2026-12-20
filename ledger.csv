@@ -80,12 +80,13 @@ fcd99,2026-12-20T17:20:03,,,2026-12-21T03:00:00,NCAAM,game,Hawai'i Rainbow Warri
 c7097,2026-12-20T17:40:03,,,2026-12-20T18:00:00,NFL,prop,Jaylen Wright Under 1.5 receptions,Miami Dolphins at Green Bay Packers,DraftKings,-156,-164,,1.7,,0.65,WIN,0.42
 091b6,2026-12-20T17:40:03,,,2026-12-20T18:05:00,NFL,prop,Tyrone Tracy Jr. Over 1.5 receptions,Cleveland Browns at New York Giants,DraftKings,+148,+144,+147,1.6,0.6,0.25,LOSS,-0.25
 c3e96,2026-12-20T18:20:03,,,2026-12-20T21:10:00,NBA,prop,Cedric Coward Under 7.5 rebounds,Phoenix Suns at Memphis Grizzlies,BetMGM,+105,+103,+103,1.0,1.0,0.25,OPEN,
-5e1c4,2026-12-20T19:40:03,,,2026-12-20T20:40:00,NBA,prop,Fred VanVleet Over 4.5 assists,Houston Rockets at Toronto Raptors,BetMGM,-130,-139,-139,2.7,2.7,0.9,OPEN,
-1f06d,2026-12-20T19:40:03,,,2026-12-20T20:40:00,NBA,prop,Jabari Smith Jr Under 6.5 rebounds,Houston Rockets at Toronto Raptors,BetMGM,-125,-128,-127,1.1,0.6,0.35,OPEN,
-2d1c4,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Jaren Jackson Jr Over 11.5 points,Utah Jazz at Cleveland Cavaliers,DraftKings,-122,-127,,1.6,,0.5,OPEN,
-db686,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Domantas Sabonis Over 11.5 rebounds,Sacramento Kings at Miami Heat,DraftKings,-108,-114,,2.6,,0.7,OPEN,
-0634a,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Darius Acuff Jr. Under 24.5 points,Sacramento Kings at Miami Heat,BetMGM,-118,-123,,2.0,,0.6,OPEN,
+5e1c4,2026-12-20T19:40:03,,,2026-12-20T20:40:00,NBA,prop,Fred VanVleet Over 4.5 assists,Houston Rockets at Toronto Raptors,BetMGM,-130,-139,-139,2.7,2.7,0.9,LOSS,-0.9
+1f06d,2026-12-20T19:40:03,,,2026-12-20T20:40:00,NBA,prop,Jabari Smith Jr Under 6.5 rebounds,Houston Rockets at Toronto Raptors,BetMGM,-125,-128,-127,1.1,0.6,0.35,WIN,0.28
+2d1c4,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Jaren Jackson Jr Over 11.5 points,Utah Jazz at Cleveland Cavaliers,DraftKings,-122,-127,-159,1.6,11.8,0.5,OPEN,
+db686,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Domantas Sabonis Over 11.5 rebounds,Sacramento Kings at Miami Heat,DraftKings,-108,-114,+106,2.6,-6.2,0.7,OPEN,
+0634a,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Darius Acuff Jr. Under 24.5 points,Sacramento Kings at Miami Heat,BetMGM,-118,-123,-125,2.0,3.0,0.6,OPEN,
 bb648,2026-12-20T21:20:03,,,2026-12-21T00:10:00,NBA,prop,Michael Porter Jr. Over 17.5 points,San Antonio Spurs at New Orleans Pelicans,FanDuel,+100,-102,,1.2,,0.3,OPEN,
 c7e3c,2026-12-20T22:20:03,2026-12-20T22:25:05+00:00,https://x.com/tidbitsbets/status/2134777131699757551,2026-12-21T01:10:00,NBA,prop,Daniss Jenkins Under 3.5 rebounds,Detroit Pistons at Boston Celtics,BetMGM,-125,-130,,1.8,,0.55,OPEN,
-0e248,2026-12-20T23:00:03,,,2026-12-21T00:10:00,NBA,game,Oklahoma City Thunder moneyline,Oklahoma City Thunder at Atlanta Hawks,BetMGM,+105,+100,,2.3,,0.55,OPEN,
-37c46,2026-12-20T23:00:03,,,2026-12-21T00:10:00,NBA,prop,Shai Gilgeous-Alexander Under 5.5 assists,Oklahoma City Thunder at Atlanta Hawks,BetMGM,+115,+112,,1.2,,0.25,OPEN,
+0e248,2026-12-20T23:00:03,2026-12-20T23:05:06+00:00,https://x.com/tidbitsbets/status/2134787201934213322,2026-12-21T00:10:00,NBA,game,Oklahoma City Thunder moneyline,Oklahoma City Thunder at Atlanta Hawks,BetMGM,+105,+100,,2.3,,0.55,OPEN,
+37c46,2026-12-20T23:00:03,2026-12-20T23:05:06+00:00,https://x.com/tidbitsbets/status/2134787201934213322,2026-12-21T00:10:00,NBA,prop,Shai Gilgeous-Alexander Under 5.5 assists,Oklahoma City Thunder at Atlanta Hawks,BetMGM,+115,+112,,1.2,,0.25,OPEN,
+48df8,2026-12-20T23:20:03,,,2026-12-21T01:10:00,NBA,game,Milwaukee Bucks moneyline,Golden State Warriors at Milwaukee Bucks,FanDuel,+164,+158,,2.4,,0.35,OPEN,
