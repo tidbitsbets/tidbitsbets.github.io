@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why parlays lose: the math | TIDBITS</title><meta name="description" content="Every leg of a parlay multiplies the sportsbook&#x27;s margin. At -110 per leg, the book keeps about 4.5% of a single bet but about 17% of a 4-leg parlay. The full table.">
+<link rel="canonical" href="https://tidbitsbets.github.io/learn/why-parlays-lose.html"><link rel="icon" type="image/png" href="../favicon.png">
+<meta property="og:type" content="article"><meta property="og:url" content="https://tidbitsbets.github.io/learn/why-parlays-lose.html">
+<meta property="og:title" content="Why parlays lose: the math"><meta property="og:description" content="Every leg of a parlay multiplies the sportsbook&#x27;s margin. At -110 per leg, the book keeps about 4.5% of a single bet but about 17% of a 4-leg parlay. The full table.">
+<meta property="og:image" content="https://tidbitsbets.github.io/og.png"><meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@800;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);
+--mute:light-dark(#4a5d75,#9fb3c8);--sky:light-dark(#4fb3e8,#123a5c);--skyink:light-dark(#0b2440,#eaf6ff);
+--pale:light-dark(#eaf5fc,#102236);--line:light-dark(#d5e4ef,#1f3650);--org:#ff7a1a;--orgink:light-dark(#b84d00,#ff9a4d)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+nav{background:var(--sky);color:var(--skyink);padding:10px max(5vw,16px)}
+nav .w{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav a{color:inherit;font-weight:600;text-decoration:none}nav .logo{line-height:0}
+main{max-width:760px;margin:0 auto;padding:40px max(5vw,16px) 30px}
+h1,h2{font-family:Outfit,Inter,sans-serif;font-weight:800;line-height:1.1}h1{font-size:clamp(34px,5vw,48px);margin:.2em 0 .3em}
+h2{font-size:26px;margin:1.6em 0 .4em}.kick{font:700 13px Inter;letter-spacing:2px;color:var(--orgink)}
+.lede{font-size:20px;color:var(--mute)}a{color:var(--orgink)}
+.box{background:var(--pale);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:1.2em 0}
+.big{font:800 44px Outfit;color:var(--orgink);line-height:1}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:16px}th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--mute)}
+.list a{display:block;padding:16px 20px;border:1px solid var(--line);border-radius:14px;margin:12px 0;text-decoration:none;color:var(--ink)}
+.list a b{display:block;font:800 22px Outfit}.list a span{color:var(--mute)}
+footer{max-width:760px;margin:0 auto;padding:20px max(5vw,16px) 50px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+</style></head><body>
+<nav><div class="w"><a class="logo" href="../" aria-label="TIDBITS home"><svg xmlns='http://www.w3.org/2000/svg' width='110' height='47' viewBox='0 0 110.0 46.6' role='img' aria-label='TIDBITS'><defs><mask id='tk2'><rect x='0.0' y='0.0' width='110' height='44' rx='4.84' fill='#fff'/><circle cx='0.0' cy='28.16' r='3.74' fill='#000'/><circle cx='110.0' cy='28.16' r='3.74' fill='#000'/></mask></defs><g transform='rotate(0.0 55.0 23.32)'><g transform='translate(0 2.6399999999999997)'><rect x='0.0' y='0.0' width='110' height='44' fill='#10223a' mask='url(#tk2)'/></g><g mask='url(#tk2)'><rect x='0.0' y='0.0' width='110' height='44' fill='#fff'/><rect x='0.0' y='28.16' width='110' height='15.84' fill='#ff7a1a'/></g><line x1='5.236' y1='28.16' x2='104.764' y2='28.16' stroke='#10223a' stroke-width='1.5' stroke-dasharray='2.2 1.8'/><text x='55.0' y='20.7328' text-anchor='middle' font-family='Outfit,sans-serif' font-weight='900' font-size='18.5' fill='#10223a' textLength='88.0' lengthAdjust='spacingAndGlyphs'>TIDBITS</text><text x='55.0' y='38.139199999999995' text-anchor='middle' font-family='Inter,sans-serif' font-weight='700' font-size='5.7' fill='#fff' textLength='77.0' lengthAdjust='spacing'>BEAT THE CLOSE</text></g></svg></a>
+<span><a href="../learn/">Learn</a> &nbsp; <a href="../#record">Record</a></span></div></nav>
+<main><div class="kick">LEARN</div><h1>Why parlays lose: the math</h1><p class='lede'>Every leg multiplies the book&#x27;s cut.</p>
+<p>Parlays are the most promoted bet on every sportsbook app. The reason is simple arithmetic: <b>each leg you add
+multiplies the book's margin into the price.</b></p>
+<h2>The setup</h2>
+<p>Take bets that are true 50/50 coin flips, priced at the usual −110 (decimal 1.909). The fair price for a coin flip
+is +100 (decimal 2.00). That gap is the book's margin.</p>
+<table><thead><tr><th>Legs</th><th>Parlay pays</th><th>Fair price</th><th>Book keeps (on average)</th></tr></thead><tbody>
+<tr><td>1 (single bet)</td><td>−110</td><td>+100</td><td>4.5%</td></tr>
+<tr><td>2</td><td>+264</td><td>+300</td><td>8.9%</td></tr>
+<tr><td>3</td><td>+596</td><td>+700</td><td>13.0%</td></tr>
+<tr><td>4</td><td>+1228</td><td>+1500</td><td>17.0%</td></tr>
+</tbody></table>
+<p>How it's worked out: the parlay's decimal odds are the legs' odds multiplied together (1.909 × 1.909 = 3.645,
+or +264). The chance of hitting two coin flips is 25%. On average the book pays back 0.25 × 3.645 = 0.911 of every
+dollar bet, so it keeps 8.9%. With three legs it keeps 13%, with four 17%.</p>
+<h2>What this means</h2>
+<p>A parlay isn't a bad bet because it's hard to hit. Long odds are fine when the price is fair. It's a bad bet
+because the price gets worse with every leg. To beat a 4-leg parlay over time you'd need an edge on every single leg
+big enough to overcome a 17% cut.</p>
+<p>We never post parlays. We bet one price at a time, and only when that price is better than fair.
+<a href="sportsbook-margin.html">How the book's margin works.</a></p>
+</main>
+<footer><b>21+ only. Gambling problem? Call 1-800-GAMBLER</b> (1-800-426-2537).
+For information only, not financial advice. TIDBITS results are paper results. We take no affiliate money from
+sportsbooks.</footer><script>fetch('../record.json',{cache:'no-store'}).then(r=>r.json()).then(r=>{const s=r.summary;
+document.querySelectorAll('[data-live]').forEach(e=>{const k=e.dataset.live;
+e.textContent=k==='clv'?(s.clv>0?'+':'')+s.clv.toFixed(1)+'%':k==='pm'?s.pm.toFixed(1):k==='n'?s.valued:
+k==='beat'?s.beat_close:k==='target'?r.verdict.target:''})}).catch(()=>{})</script></body></html>
