@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T22:18+00:00",
+ "updated": "2026-12-20T22:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 87,
+  "picks": 88,
   "valued": 77,
   "clv": 2.1,
   "pm": 1.1,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 51,
+   "picks": 52,
    "valued": 47,
    "clv": 2.0,
    "pm": 1.4,
@@ -192,6 +192,27 @@
   2.05
  ],
  "picks": [
+  {
+   "id": "c7e3c",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Daniss Jenkins Under 3.5 rebounds",
+   "matchup": "Detroit Pistons at Boston Celtics",
+   "book": "BetMGM",
+   "price": "-125",
+   "fair": 1.77,
+   "close": null,
+   "edge": 1.8,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.55,
+   "start": "Dec 20, 8:10 PM ET",
+   "start_utc": "2026-12-21T01:10:00+00:00",
+   "picked_utc": "2026-12-20T22:20:03.300890+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats agree: we project 3.0 rebounds in 34 minutes (recent average 2.9 in 33), 66% to go under.\nInjuries: Boston Celtics: Devin Carter out; Neemias Queta questionable. Detroit Pistons: Cade Cunningham, Jalen Duren, Taurean Prince out; Paul Reed, Javonte Green questionable."
+  },
   {
    "id": "bb648",
    "sport": "NBA",
