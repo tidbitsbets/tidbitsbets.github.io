@@ -215,16 +215,16 @@ footer p{max-width:none;margin:0 0 .6em}
  <div class="clv">
   <div>
    <h3>Why we care if the line moved our way, not just wins</h3>
-   <p>A 50-50 bet can win five in a row by luck. The line at game time (the closing price) is the market's final, best-informed number. Beat it often enough and profit follows over time; fail to beat it and no hot streak lasts.</p>
-   <p style="margin:0">So the verdict is set in advance: after 150 picks, the average beat of the close must be more than two standard errors above zero. Until then, we call it unproven.</p>
+   <p>A 50-50 bet can win five in a row by luck. The line at game time (the closing price) is the market's final, best-informed number. If the line keeps moving your way after you bet, profit follows over time. If it keeps moving against you, no hot streak lasts.</p>
+   <p style="margin:0">So the verdict is set in advance: after 150 picks, the lines must have moved our way by more than luck can explain. Until then, we call it unproven.</p>
   </div>
   <div>
    <div class="move" id="move" aria-label="How the market moved after a real pick">
     <div><span>We bet at</span><span class="b o" style="width:100%"></span><em>−102</em></div>
-    <div><span>Fair at pick</span><span class="b" style="width:98%"></span><em>−104</em></div>
-    <div><span>Fair at close</span><span class="b" style="width:91%"></span><em>−112</em></div>
+    <div><span>Worth then</span><span class="b" style="width:98%"></span><em>−104</em></div>
+    <div><span>Game time</span><span class="b" style="width:91%"></span><em>−112</em></div>
    </div>
-   <p class="sub" id="m-cap" style="font-size:14px;color:var(--mute);margin:10px 0 0">Zaccharie Risacher Over 10.5 points (NBA). By tip-off the market agreed with us: our price was 4.5% better than the close. Bar length is the payout per dollar.</p>
+   <p class="sub" id="m-cap" style="font-size:14px;color:var(--mute);margin:10px 0 0">Zaccharie Risacher Over 10.5 points (NBA). By tip-off the line had moved to −112: we got a number 4.5% better than where it ended. Bar length is the payout per dollar.</p>
   </div>
  </div>
 </div></section>
@@ -238,15 +238,15 @@ footer p{max-width:none;margin:0 0 .6em}
   <div class="verdict">
    <div class="state" id="v-state">In progress</div>
    <div class="track"><i id="v-bar" style="width:43%"></i></div>
-   <p id="v-text">65 of 150 picks valued. Pass needs the average beat of the close to stay more than two standard errors above zero.</p>
+   <p id="v-text">65 of 150 picks graded. To pass, the lines must move our way by more than luck can explain.</p>
   </div>
  </div>
  <div class="grid2">
-  <div class="panel"><h3>How far the line moved our way, pick by pick</h3><p class="sub" id="c-sub">Running average across all valued picks</p><svg id="curve" role="img" aria-label="Running average value versus the closing price"></svg></div>
-  <div class="panel"><h3>By market</h3><p class="sub">Average beat of the close, with picks valued</p><div class="grp" id="groups"></div></div>
+  <div class="panel"><h3>How far the line moved our way, pick by pick</h3><p class="sub" id="c-sub">Running average across all valued picks</p><svg id="curve" role="img" aria-label="Running average of how far the line moved our way"></svg></div>
+  <div class="panel"><h3>By market</h3><p class="sub">How far the line moved our way, with number of picks</p><div class="grp" id="groups"></div></div>
  </div>
  <div class="filters" role="group" aria-label="Filter by sport" id="filters"></div>
- <div class="scroll"><table class="stack" id="picks"><thead><tr><th>Pick</th><th>Sport</th><th>Book</th><th class="r">Price</th><th class="r">Vs close</th><th class="r">Result</th></tr></thead><tbody></tbody></table></div>
+ <div class="scroll"><table class="stack" id="picks"><thead><tr><th>Pick</th><th>Sport</th><th>Book</th><th class="r">Price</th><th class="r">Line moved</th><th class="r">Result</th></tr></thead><tbody></tbody></table></div>
  <button class="btn more" id="more" type="button" hidden style="background:var(--paper);color:var(--ink);border-color:var(--ink);cursor:pointer;font:inherit;font-weight:600">Show more</button>
  <p class="updated"><a href="ledger.csv" download style="color:var(--orgink);font-weight:600">Download every pick (CSV)</a> · open it in any spreadsheet and check our numbers yourself. · <a href="learn/odds-calculator.html" style="color:var(--orgink);font-weight:600">Check any price with our odds calculator</a></p>
  <p class="updated" id="updated"></p>
@@ -256,17 +256,17 @@ footer p{max-width:none;margin:0 0 .6em}
  <h2>The lab: what we tested and threw out</h2>
  <p class="lede">Most betting accounts show you their wins. Here are the ideas that failed our own tests, with the numbers. If an idea can't beat the market on data it hasn't seen, it doesn't send picks.</p>
  <div class="cards" id="cards"></div>
- <p class="lesson">Stats models can predict games well and still lose money, because the line already knows it. <b>The edge is in the price, not the prediction.</b></p>
+ <p class="lesson">Stats models can predict games well and still lose money, because the line already knows it. <b>The money is in the price, not the prediction.</b></p>
 </div></section>
 
 <section class="rules band"><div class="wrap">
  <h2>What we will never do</h2>
  <ul>
-  <li><div><b>No pick when there's no edge</b><span>Some days the answer is pass. We post that too.</span></div></li>
+  <li><div><b>No pick when every price is fair</b><span>Some days there's nothing worth betting. We post that too.</span></div></li>
   <li><div><b>No parlays, teasers or promos</b><span>Stacking bets multiplies the book's margin. Boosts aren't a system.</span></div></li>
   <li><div><b>No deleting losses</b><span>The ledger is written by code and never edited by hand.</span></div></li>
   <li><div><b>No picks after the fact</b><span>Every pick is posted before start time with its price and book.</span></div></li>
-  <li><div><b>No guarantees</b><span>An edge of a few percent still loses often. Bet only what you can lose.</span></div></li>
+  <li><div><b>No guarantees</b><span>Even a good price loses often. Bet only what you can lose.</span></div></li>
   <li><div><b>No moving the goalposts</b><span>The pass mark was set before the first live pick and stays put.</span></div></li>
  </ul>
 </div></section>
@@ -361,8 +361,8 @@ function ticket(ps){
  if(!f.close)return;
  const a=parseInt(f.price.replace('−','-'),10),pd=a>0?1+a/100:1+100/-a,top=Math.max(pd,f.fair,f.close);
  const bar=(n,d,o)=>`<div><span>${n}</span><span class="b${o?' o':''}" style="width:${((d-1)/(top-1)*100).toFixed(0)}%"></span><em>${esc(am(d).replace('-','−'))}</em></div>`;
- $('move').innerHTML=bar('We bet at',pd,1)+bar('Fair at pick',f.fair)+bar('Fair at close',f.close);
- $('m-cap').textContent=`${f.bet} (${f.sport}). By the start the market agreed with us: our price was ${f.clv}% better than the close. Bar length is the payout per dollar.`;
+ $('move').innerHTML=bar('We bet at',pd,1)+bar('Worth then',f.fair)+bar('Game time',f.close);
+ $('m-cap').textContent=`${f.bet} (${f.sport}). By game time the line had moved our way: we got a number ${f.clv}% better than where it ended. Bar length is the payout per dollar.`;
 }
 
 function render(r){
@@ -377,13 +377,13 @@ function render(r){
   :v.state==='NOT PROVEN'?'Not proven after the full test'
   :s.clv-s.pm>0?'The lines are moving our way, with the verdict still to come'
   :s.clv>0?'The lines are moving our way so far, but it\'s not proven yet':'The lines are moving against us so far';
- $('c-sub').textContent=`Running average across ${s.valued} valued picks. Above the line means better prices than the market closed at.`;
+ $('c-sub').textContent=`Running average across ${s.valued} graded picks. Above zero means the lines moved our way.`;
  const d=new Date(r.updated);$('updated').textContent='Updated '+d.toLocaleString([], {dateStyle:'medium',timeStyle:'short'});
  all=r.picks;filters();rows();curve(r.curve);groups(r.groups);ticket(all);
 }
 
 fetch('record.json',{cache:'no-store'}).then(x=>x.json()).then(render).catch(()=>{$('updated').textContent='The live record could not be loaded. Figures above are from Dec 19, 2026.'});
-addEventListener('claude:export',e=>e.detail.setRows('#picks',all.map(x=>({Pick:x.bet,Game:x.matchup,Start:x.start,Sport:x.sport,Book:x.book,Price:x.price,Units:x.units,'Vs close':x.clv==null?'':x.clv+'%',Result:x.result}))));
+addEventListener('claude:export',e=>e.detail.setRows('#picks',all.map(x=>({Pick:x.bet,Game:x.matchup,Start:x.start,Sport:x.sport,Book:x.book,Price:x.price,Units:x.units,'Line moved':x.clv==null?'':x.clv+'%',Result:x.result}))));
 }
 </script>
 </body>
