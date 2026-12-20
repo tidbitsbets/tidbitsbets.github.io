@@ -295,8 +295,7 @@ const LAB=[
  {big:'−0.01',t:'College hoops stats model',p:'6,703 unseen games. Its disagreement with the line predicted nothing (slope −0.01 ± 0.05).'},
  {big:'6 / 148',t:'Hockey',p:'The price rule found only 6 picks in 148 games, below the pre-set mark. Dropped.'},
  {big:'~0%',t:'One sharp book alone',p:'Using BetOnline as the only fair price found no value. Averaging two or more sources did.'},
- {big:'−0.2%',t:'Guessing unquoted lines',p:'Pricing a line the sharp books don\'t quote, by shifting from a nearby one, lost value.'},
- {big:'Fail',t:'eBasketball model',p:'45,794 games. Better than recent form in one league, not the other, so it failed the rule set in advance.'}];
+ {big:'−0.2%',t:'Guessing unquoted lines',p:'Pricing a line the sharp books don\'t quote, by shifting from a nearby one, lost value.'}];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 const sgn=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1);
