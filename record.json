@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T22:50+00:00",
+ "updated": "2026-12-20T23:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 88,
+  "picks": 90,
   "valued": 77,
   "clv": 2.1,
   "pm": 1.1,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 52,
+   "picks": 53,
    "valued": 47,
    "clv": 2.0,
    "pm": 1.4,
@@ -68,7 +68,7 @@
   },
   {
    "name": "NBA games",
-   "picks": 4,
+   "picks": 5,
    "valued": 4,
    "clv": -4.2,
    "pm": 9.9,
@@ -192,6 +192,48 @@
   2.05
  ],
  "picks": [
+  {
+   "id": "0e248",
+   "sport": "NBA",
+   "kind": "game",
+   "bet": "Oklahoma City Thunder moneyline",
+   "matchup": "Oklahoma City Thunder at Atlanta Hawks",
+   "book": "BetMGM",
+   "price": "+105",
+   "fair": 2.0,
+   "close": null,
+   "edge": 2.3,
+   "sources": "BetOnline, Pinnacle, the betting exchanges",
+   "units": 0.55,
+   "start": "Dec 20, 7:10 PM ET",
+   "start_utc": "2026-12-21T00:10:00+00:00",
+   "picked_utc": "2026-12-20T23:00:03.386117+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
+  {
+   "id": "37c46",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Shai Gilgeous-Alexander Under 5.5 assists",
+   "matchup": "Oklahoma City Thunder at Atlanta Hawks",
+   "book": "BetMGM",
+   "price": "+115",
+   "fair": 2.12,
+   "close": null,
+   "edge": 1.2,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.25,
+   "start": "Dec 20, 7:10 PM ET",
+   "start_utc": "2026-12-21T00:10:00+00:00",
+   "picked_utc": "2026-12-20T23:00:03.386117+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 6.1 assists in 34 minutes (recent average 5.6 in 34), 46% to go under.\nInjuries: Atlanta Hawks: Jalen Johnson, CJ McCollum, Aaron Wiggins out. Oklahoma City Thunder: Ajay Mitchell, Jalen Williams, Chet Holmgren, Alex Caruso, Cason Wallace, Jaylin Williams out."
+  },
   {
    "id": "c7e3c",
    "sport": "NBA",
