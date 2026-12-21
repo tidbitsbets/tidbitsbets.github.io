@@ -65,7 +65,7 @@ c4317,2026-12-19T22:00:04,,,2026-12-19T23:10:00,NBA,prop,Deni Avdija Under 6.5 a
 ca48e,2026-12-19T22:20:04,,,2026-12-20T01:10:00,NBA,prop,Josh Giddey Over 8.5 assists,Chicago Bulls at Dallas Mavericks,BetMGM,-105,-110,+110,1.9,-7.2,0.5,LOSS,-0.5
 b733e,2026-12-19T23:20:04,,,2026-12-20T02:10:00,NBA,prop,Austin Reaves Under 28.5 points,Los Angeles Lakers at Denver Nuggets,DraftKings,-111,-115,-112,1.8,0.6,0.5,WIN,0.45
 9e0a8,2026-12-20T00:00:04,,,2026-12-20T01:10:00,NBA,prop,Zaccharie Risacher Over 10.5 points,Chicago Bulls at Dallas Mavericks,DraftKings,-102,-104,-112,1.1,4.5,0.25,WIN,0.25
-2869a,2026-12-20T15:00:05,,,2026-12-20T21:05:00,NFL,game,Arizona Cardinals moneyline,New York Jets at Arizona Cardinals,FanDuel,+205,+200,+190,1.7,5.2,0.2,OPEN,
+2869a,2026-12-20T15:00:05,,,2026-12-20T21:05:00,NFL,game,Arizona Cardinals moneyline,New York Jets at Arizona Cardinals,FanDuel,+205,+200,+190,1.7,5.2,0.2,LOSS,-0.2
 6c852,2026-12-20T15:00:05,,,2026-12-20T18:00:00,NFL,prop,Rico Dowdle Over 1.5 receptions,Baltimore Ravens at Pittsburgh Steelers,FanDuel,-108,-111,-110,1.5,1.2,0.4,WIN,0.37
 49a84,2026-12-20T15:00:05,,,2026-12-20T18:00:00,NFL,prop,Harold Fannin Jr. Under 4.5 receptions,Cleveland Browns at New York Giants,BetMGM,+120,+117,+111,1.6,4.0,0.35,LOSS,-0.35
 1b11f,2026-12-20T15:00:05,,,2026-12-21T02:00:00,NCAAM,game,UTEP Miners moneyline,Howard Bison at UTEP Miners,FanDuel,-278,-286,,1.0,,0.75,OPEN,
@@ -85,10 +85,12 @@ c3e96,2026-12-20T18:20:03,,,2026-12-20T21:10:00,NBA,prop,Cedric Coward Under 7.5
 2d1c4,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Jaren Jackson Jr Over 11.5 points,Utah Jazz at Cleveland Cavaliers,DraftKings,-122,-127,-159,1.6,11.8,0.5,OPEN,
 db686,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Domantas Sabonis Over 11.5 rebounds,Sacramento Kings at Miami Heat,DraftKings,-108,-114,+106,2.6,-6.2,0.7,OPEN,
 0634a,2026-12-20T20:20:04,,,2026-12-20T23:10:00,NBA,prop,Darius Acuff Jr. Under 24.5 points,Sacramento Kings at Miami Heat,BetMGM,-118,-123,-125,2.0,3.0,0.6,OPEN,
-bb648,2026-12-20T21:20:03,,,2026-12-21T00:10:00,NBA,prop,Michael Porter Jr. Over 17.5 points,San Antonio Spurs at New Orleans Pelicans,FanDuel,+100,-102,,1.2,,0.3,OPEN,
+bb648,2026-12-20T21:20:03,,,2026-12-21T00:10:00,NBA,prop,Michael Porter Jr. Over 17.5 points,San Antonio Spurs at New Orleans Pelicans,FanDuel,+100,-102,+106,1.2,-2.9,0.3,OPEN,
 c7e3c,2026-12-20T22:20:03,2026-12-20T22:25:05+00:00,https://x.com/tidbitsbets/status/2134777131699757551,2026-12-21T01:10:00,NBA,prop,Daniss Jenkins Under 3.5 rebounds,Detroit Pistons at Boston Celtics,BetMGM,-125,-130,,1.8,,0.55,OPEN,
-0e248,2026-12-20T23:00:03,2026-12-20T23:05:06+00:00,https://x.com/tidbitsbets/status/2134787201934213322,2026-12-21T00:10:00,NBA,game,Oklahoma City Thunder moneyline,Oklahoma City Thunder at Atlanta Hawks,BetMGM,+105,+100,,2.3,,0.55,OPEN,
-37c46,2026-12-20T23:00:03,2026-12-20T23:05:06+00:00,https://x.com/tidbitsbets/status/2134787201934213322,2026-12-21T00:10:00,NBA,prop,Shai Gilgeous-Alexander Under 5.5 assists,Oklahoma City Thunder at Atlanta Hawks,BetMGM,+115,+112,,1.2,,0.25,OPEN,
+0e248,2026-12-20T23:00:03,2026-12-20T23:05:06+00:00,https://x.com/tidbitsbets/status/2134787201934213322,2026-12-21T00:10:00,NBA,game,Oklahoma City Thunder moneyline,Oklahoma City Thunder at Atlanta Hawks,BetMGM,+105,+100,+101,2.3,1.8,0.55,OPEN,
+37c46,2026-12-20T23:00:03,2026-12-20T23:05:06+00:00,https://x.com/tidbitsbets/status/2134787201934213322,2026-12-21T00:10:00,NBA,prop,Shai Gilgeous-Alexander Under 5.5 assists,Oklahoma City Thunder at Atlanta Hawks,BetMGM,+115,+112,+110,1.2,2.1,0.25,OPEN,
 48df8,2026-12-20T23:20:03,2026-12-20T23:25:05+00:00,https://x.com/tidbitsbets/status/2134792232343363934,2026-12-21T01:10:00,NBA,game,Milwaukee Bucks moneyline,Golden State Warriors at Milwaukee Bucks,FanDuel,+164,+158,,2.4,,0.35,OPEN,
-0cc3a,2026-12-21T00:00:03,,,2026-12-21T01:10:00,NBA,prop,Ausar Thompson Under 11.5 points,Detroit Pistons at Boston Celtics,BetMGM,-120,-128,,2.6,,0.75,OPEN,
-9bcda,2026-12-21T00:00:03,,,2026-12-21T01:10:00,NBA,prop,Tyler Herro Over 20.5 points,Golden State Warriors at Milwaukee Bucks,BetMGM,-105,-109,,1.4,,0.35,OPEN,
+0cc3a,2026-12-21T00:00:03,2026-12-21T00:05:05+00:00,https://x.com/tidbitsbets/status/2134802299708932183,2026-12-21T01:10:00,NBA,prop,Ausar Thompson Under 11.5 points,Detroit Pistons at Boston Celtics,BetMGM,-120,-128,,2.6,,0.75,OPEN,
+9bcda,2026-12-21T00:00:03,2026-12-21T00:05:05+00:00,https://x.com/tidbitsbets/status/2134802299708932183,2026-12-21T01:10:00,NBA,prop,Tyler Herro Over 20.5 points,Golden State Warriors at Milwaukee Bucks,BetMGM,-105,-109,,1.4,,0.35,OPEN,
+b8b9e,2026-12-21T00:20:03,,,2026-12-21T03:10:00,NBA,prop,Brandon Ingram Under 5.5 rebounds,Indiana Pacers at Los Angeles Clippers,BetMGM,-115,-119,,1.5,,0.45,OPEN,
+aca1e,2026-12-21T00:20:03,,,2026-12-21T03:10:00,NBA,prop,Darius Garland Under 6.5 assists,Indiana Pacers at Los Angeles Clippers,DraftKings,-106,-110,,1.4,,0.4,OPEN,
