@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:25+00:00",
+ "updated": "2026-12-21T00:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 95,
@@ -217,7 +217,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 4.3 rebounds in 28 minutes (recent average 5.1 in 30), 72% to go under.\nInjuries: LA Clippers: injury report not in yet. Indiana Pacers: injury report not in yet."
+   "note": "Stats agree: we project 4.3 rebounds in 28 minutes (recent average 5.1 in 30), 72% to go under.\nInjuries: LA Clippers: injury report not in yet. Indiana Pacers: injury report not in yet.",
+   "post": "2134807333771338010",
+   "posted_utc": "2026-12-21T00:25:05+00:00"
   },
   {
    "id": "aca1e",
@@ -238,7 +240,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 7.0 assists in 31 minutes (recent average 6.8 in 31), 47% to go under.\nInjuries: LA Clippers: injury report not in yet. Indiana Pacers: injury report not in yet."
+   "note": "Stats do NOT agree: we project 7.0 assists in 31 minutes (recent average 6.8 in 31), 47% to go under.\nInjuries: LA Clippers: injury report not in yet. Indiana Pacers: injury report not in yet.",
+   "post": "2134807333771338010",
+   "posted_utc": "2026-12-21T00:25:05+00:00"
   },
   {
    "id": "0cc3a",
