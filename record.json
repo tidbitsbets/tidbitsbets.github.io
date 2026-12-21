@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T23:05+00:00",
+ "updated": "2026-12-21T23:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 114,
+  "picks": 115,
   "valued": 92,
   "clv": 1.5,
   "pm": 1.2,
@@ -38,7 +38,7 @@
   },
   {
    "name": "NCAAM games",
-   "picks": 23,
+   "picks": 24,
    "valued": 19,
    "clv": 2.9,
    "pm": 1.6,
@@ -208,6 +208,27 @@
  ],
  "picks": [
   {
+   "id": "2b9bd",
+   "sport": "NCAAM",
+   "kind": "game",
+   "bet": "Northwestern St Demons moneyline",
+   "matchup": "SE Louisiana Lions at Northwestern St Demons",
+   "book": "FanDuel",
+   "price": "-156",
+   "fair": 1.62,
+   "close": null,
+   "edge": 1.2,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.5,
+   "start": "Dec 21, 7:30 PM ET",
+   "start_utc": "2026-12-22T00:30:00+00:00",
+   "picked_utc": "2026-12-21T23:20:03.516988+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
+  {
    "id": "34d0a",
    "sport": "NBA",
    "kind": "prop",
@@ -226,7 +247,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 2.6 assists in 34 minutes (recent average 2.7 in 35), 53% to go under.\nInjuries: Charlotte Hornets: Kon Knueppel out. Philadelphia 76ers: Joel Embiid, Rayan Rupert out."
+   "note": "Stats do NOT agree: we project 2.6 assists in 34 minutes (recent average 2.7 in 35), 53% to go under.\nInjuries: Charlotte Hornets: Kon Knueppel out. Philadelphia 76ers: Joel Embiid, Rayan Rupert out.",
+   "post": "2135149591574028622",
+   "posted_utc": "2026-12-21T23:05:06+00:00"
   },
   {
    "id": "be02a",
@@ -247,7 +270,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 20.2 points in 33 minutes (recent average 19.0 in 34), 49% to go over.\nInjuries: Orlando Magic: Franz Wagner, Paolo Banchero, Goga Bitadze out. Sacramento Kings: Keegan Murray out."
+   "note": "Stats do NOT agree: we project 20.2 points in 33 minutes (recent average 19.0 in 34), 49% to go over.\nInjuries: Orlando Magic: Franz Wagner, Paolo Banchero, Goga Bitadze out. Sacramento Kings: Keegan Murray out.",
+   "post": "2135149591574028622",
+   "posted_utc": "2026-12-21T23:05:06+00:00"
   },
   {
    "id": "a6f5b",
@@ -268,7 +293,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 12.5 points in 30 minutes (recent average 10.6 in 30), 50% to go over.\nInjuries: Orlando Magic: Franz Wagner, Paolo Banchero, Goga Bitadze out. Sacramento Kings: Keegan Murray out."
+   "note": "Stats do NOT agree: we project 12.5 points in 30 minutes (recent average 10.6 in 30), 50% to go over.\nInjuries: Orlando Magic: Franz Wagner, Paolo Banchero, Goga Bitadze out. Sacramento Kings: Keegan Murray out.",
+   "post": "2135149591574028622",
+   "posted_utc": "2026-12-21T23:05:06+00:00"
   },
   {
    "id": "13f34",
