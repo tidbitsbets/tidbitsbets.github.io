@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T15:05+00:00",
+ "updated": "2026-12-21T15:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 96,
+  "picks": 97,
   "valued": 90,
   "clv": 1.6,
   "pm": 1.3,
@@ -38,7 +38,7 @@
   },
   {
    "name": "NCAAM games",
-   "picks": 18,
+   "picks": 19,
    "valued": 17,
    "clv": 3.3,
    "pm": 1.6,
@@ -206,6 +206,27 @@
  ],
  "picks": [
   {
+   "id": "01f09",
+   "sport": "NCAAM",
+   "kind": "game",
+   "bet": "Utah State Aggies moneyline",
+   "matchup": "GW Revolutionaries at Utah State Aggies",
+   "book": "FanDuel",
+   "price": "-400",
+   "fair": 1.23,
+   "close": null,
+   "edge": 1.3,
+   "sources": "BetOnline, Pinnacle, the betting exchanges",
+   "units": 1.25,
+   "start": "Dec 21, 6:30 PM ET",
+   "start_utc": "2026-12-21T23:30:00+00:00",
+   "picked_utc": "2026-12-21T15:20:03.741322+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
+  {
    "id": "21a0d",
    "sport": "NBA",
    "kind": "game",
@@ -224,7 +245,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2135028800442294445",
+   "posted_utc": "2026-12-21T15:05:07+00:00"
   },
   {
    "id": "b8b9e",
