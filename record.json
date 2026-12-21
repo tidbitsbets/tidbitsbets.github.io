@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:25+00:00",
+ "updated": "2026-12-21T22:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 111,
@@ -226,7 +226,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 3.8 rebounds in 31 minutes (recent average 3.8 in 29), 49% to go over.\nInjuries: New Orleans Pelicans: Julian Reese out; Michael Porter Jr., Trendon Watford questionable. Memphis Grizzlies: Ty Jerome out; Cameron Boozer, Isaiah Stewart questionable."
+   "note": "Stats agree: we project 3.8 rebounds in 31 minutes (recent average 3.8 in 29), 49% to go over.\nInjuries: New Orleans Pelicans: Julian Reese out; Michael Porter Jr., Trendon Watford questionable. Memphis Grizzlies: Ty Jerome out; Cameron Boozer, Isaiah Stewart questionable.",
+   "post": "2135139525219303644",
+   "posted_utc": "2026-12-21T22:25:06+00:00"
   },
   {
    "id": "a4f39",
@@ -247,7 +249,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 3.5 assists in 31 minutes (recent average 3.4 in 30), 44% to go over.\nInjuries: New Orleans Pelicans: Julian Reese out; Michael Porter Jr., Trendon Watford questionable. Memphis Grizzlies: Ty Jerome out; Cameron Boozer, Isaiah Stewart questionable."
+   "note": "Stats do NOT agree: we project 3.5 assists in 31 minutes (recent average 3.4 in 30), 44% to go over.\nInjuries: New Orleans Pelicans: Julian Reese out; Michael Porter Jr., Trendon Watford questionable. Memphis Grizzlies: Ty Jerome out; Cameron Boozer, Isaiah Stewart questionable.",
+   "post": "2135139525219303644",
+   "posted_utc": "2026-12-21T22:25:06+00:00"
   },
   {
    "id": "baeb8",
@@ -268,7 +272,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 21.2 points in 31 minutes (recent average 18.0 in 29), 65% to go under.\nInjuries: San Antonio Spurs: Victor Wembanyama, Devin Vassell, De'Aaron Fox, Keldon Johnson out. Milwaukee Bucks: Tyler Herro, Kyle Kuzma, Jaime Jaquez Jr., Myles Turner out."
+   "note": "Stats agree: we project 21.2 points in 31 minutes (recent average 18.0 in 29), 65% to go under.\nInjuries: San Antonio Spurs: Victor Wembanyama, Devin Vassell, De'Aaron Fox, Keldon Johnson out. Milwaukee Bucks: Tyler Herro, Kyle Kuzma, Jaime Jaquez Jr., Myles Turner out.",
+   "post": "2135139525219303644",
+   "posted_utc": "2026-12-21T22:25:06+00:00"
   },
   {
    "id": "4356b",
@@ -289,7 +295,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2135139525219303644",
+   "posted_utc": "2026-12-21T22:25:06+00:00"
   },
   {
    "id": "a42ae",
