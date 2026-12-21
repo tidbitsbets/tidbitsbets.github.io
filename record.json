@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T23:45+00:00",
+ "updated": "2026-12-21T00:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 91,
+  "picks": 93,
   "valued": 80,
   "clv": 2.1,
   "pm": 1.1,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 53,
+   "picks": 55,
    "valued": 50,
    "clv": 2.1,
    "pm": 1.4,
@@ -195,6 +195,48 @@
   2.08
  ],
  "picks": [
+  {
+   "id": "0cc3a",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Ausar Thompson Under 11.5 points",
+   "matchup": "Detroit Pistons at Boston Celtics",
+   "book": "BetMGM",
+   "price": "-120",
+   "fair": 1.78,
+   "close": null,
+   "edge": 2.6,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.75,
+   "start": "Dec 20, 8:10 PM ET",
+   "start_utc": "2026-12-21T01:10:00+00:00",
+   "picked_utc": "2026-12-21T00:00:03.585362+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats agree: we project 11.4 points in 30 minutes (recent average 12.3 in 30), 57% to go under.\nInjuries: Boston Celtics: Neemias Queta, Devin Carter out. Detroit Pistons: Cade Cunningham, Jalen Duren, Taurean Prince out."
+  },
+  {
+   "id": "9bcda",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Tyler Herro Over 20.5 points",
+   "matchup": "Golden State Warriors at Milwaukee Bucks",
+   "book": "BetMGM",
+   "price": "-105",
+   "fair": 1.92,
+   "close": null,
+   "edge": 1.4,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.35,
+   "start": "Dec 20, 8:10 PM ET",
+   "start_utc": "2026-12-21T01:10:00+00:00",
+   "picked_utc": "2026-12-21T00:00:03.585362+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats: no usable history for this player, or he is listed out. Milwaukee Bucks: injury report not in yet. Golden State Warriors: Draymond Green out; Stephen Curry, De'Anthony Melton questionable."
+  },
   {
    "id": "48df8",
    "sport": "NBA",
