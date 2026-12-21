@@ -406,12 +406,12 @@ function ticket(ps){
 }
 
 function render(r){
- const s=r.summary,v=r.verdict;
+ const s=r.summary,v=r.verdict,a=v.at||s;
  $('f-clv').textContent=sgn(s.clv)+'%';$('f-n').textContent=s.valued;$('f-wl').textContent=`${s.wins}–${s.losses}`;
  const st={'IN PROGRESS':'In progress','PASS':'Passed','NOT PROVEN':'Not proven','FAILED':'Failed'}[v.state]||v.state;
  $('v-state').textContent=`${st}: ${v.n} of ${v.target}`;
  $('v-bar').style.width=Math.min(100,v.n/v.target*100)+'%';
- $('v-text').textContent=`The line moved our way by ${sgn(s.clv)}% on average (give or take ${s.pm}). It moved our way on ${s.beat_close} of ${s.valued}. Record ${s.wins}–${s.losses}, ${sgn(s.units)}u on ${s.risked}u risked.`;
+ $('v-text').textContent=`The line moved our way by ${sgn(a.clv)}% on average (give or take ${a.pm}). It moved our way on ${a.beat_close} of ${a.valued}. Record ${a.wins}–${a.losses}, ${sgn(a.units)}u on ${a.risked}u risked.`;
  $('r-title').textContent=v.state==='PASS'?'The lines moved our way, beyond luck: verdict passed'
   :v.state==='FAILED'?'The lines moved against us: the rule failed'
   :v.state==='NOT PROVEN'?'Not proven after the full test'
