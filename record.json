@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T14:45+00:00",
+ "updated": "2026-12-21T15:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 95,
+  "picks": 96,
   "valued": 90,
   "clv": 1.6,
   "pm": 1.3,
@@ -68,7 +68,7 @@
   },
   {
    "name": "NBA games",
-   "picks": 6,
+   "picks": 7,
    "valued": 6,
    "clv": -7.9,
    "pm": 11.8,
@@ -205,6 +205,27 @@
   1.58
  ],
  "picks": [
+  {
+   "id": "21a0d",
+   "sport": "NBA",
+   "kind": "game",
+   "bet": "Charlotte Hornets moneyline",
+   "matchup": "Philadelphia 76ers at Charlotte Hornets",
+   "book": "FanDuel",
+   "price": "+114",
+   "fair": 2.12,
+   "close": null,
+   "edge": 1.0,
+   "sources": "BetOnline, Pinnacle, the betting exchanges",
+   "units": 0.2,
+   "start": "Dec 21, 7:10 PM ET",
+   "start_utc": "2026-12-22T00:10:00+00:00",
+   "picked_utc": "2026-12-21T15:00:03.042580+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
   {
    "id": "b8b9e",
    "sport": "NBA",
