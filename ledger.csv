@@ -68,14 +68,14 @@ b733e,2026-12-19T23:20:04,,,2026-12-20T02:10:00,NBA,prop,Austin Reaves Under 28.
 2869a,2026-12-20T15:00:05,,,2026-12-20T21:05:00,NFL,game,Arizona Cardinals moneyline,New York Jets at Arizona Cardinals,FanDuel,+205,+200,+190,1.7,5.2,0.2,LOSS,-0.2
 6c852,2026-12-20T15:00:05,,,2026-12-20T18:00:00,NFL,prop,Rico Dowdle Over 1.5 receptions,Baltimore Ravens at Pittsburgh Steelers,FanDuel,-108,-111,-110,1.5,1.2,0.4,WIN,0.37
 49a84,2026-12-20T15:00:05,,,2026-12-20T18:00:00,NFL,prop,Harold Fannin Jr. Under 4.5 receptions,Cleveland Browns at New York Giants,BetMGM,+120,+117,+111,1.6,4.0,0.35,LOSS,-0.35
-1b11f,2026-12-20T15:00:05,,,2026-12-21T02:00:00,NCAAM,game,UTEP Miners moneyline,Howard Bison at UTEP Miners,FanDuel,-278,-286,-250,1.0,-2.6,0.75,OPEN,
+1b11f,2026-12-20T15:00:05,,,2026-12-21T02:00:00,NCAAM,game,UTEP Miners moneyline,Howard Bison at UTEP Miners,FanDuel,-278,-286,-250,1.0,-2.6,0.75,WIN,0.27
 61502,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Justice Hill Under 2.5 receptions,Baltimore Ravens at Pittsburgh Steelers,DraftKings,+126,+121,+124,2.4,0.8,0.45,LOSS,-0.45
 87195,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Kevin Coleman Jr. Under 1.5 receptions,Miami Dolphins at Green Bay Packers,DraftKings,+117,+111,+114,2.9,1.5,0.6,LOSS,-0.6
 9335b,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Chris Bell Over 2.5 receptions,Miami Dolphins at Green Bay Packers,FanDuel,+134,+130,+141,1.7,-2.9,0.3,WIN,0.4
 67064,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Josh Jacobs Over 65.5 rushing yards,Miami Dolphins at Green Bay Packers,FanDuel,-114,-118,,1.4,,0.4,WIN,0.35
 70efb,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Tank Dell Under 2.5 receptions,Jacksonville Jaguars at Houston Texans,BetMGM,+115,+109,+114,2.7,0.4,0.6,LOSS,-0.6
 68dba,2026-12-20T17:00:03,,,2026-12-20T18:00:00,NFL,prop,Laquon Treadwell Under 2.5 receptions,Indianapolis Colts at Tennessee Titans,DraftKings,-122,-132,-130,3.3,3.0,1.0,WIN,0.82
-fcd99,2026-12-20T17:20:03,,,2026-12-21T03:00:00,NCAAM,game,Hawai'i Rainbow Warriors moneyline,UC Irvine Anteaters at Hawai'i Rainbow Warriors,FanDuel,-110,-112,-122,1.0,4.9,0.3,OPEN,
+fcd99,2026-12-20T17:20:03,,,2026-12-21T03:00:00,NCAAM,game,Hawai'i Rainbow Warriors moneyline,UC Irvine Anteaters at Hawai'i Rainbow Warriors,FanDuel,-110,-112,-122,1.0,4.9,0.3,LOSS,-0.3
 22626,2026-12-20T17:40:03,,,2026-12-20T18:00:00,NFL,prop,Caleb Douglas Under 3.5 receptions,Miami Dolphins at Green Bay Packers,DraftKings,+114,+110,,1.8,,0.4,WIN,0.46
 c7097,2026-12-20T17:40:03,,,2026-12-20T18:00:00,NFL,prop,Jaylen Wright Under 1.5 receptions,Miami Dolphins at Green Bay Packers,DraftKings,-156,-164,,1.7,,0.65,WIN,0.42
 091b6,2026-12-20T17:40:03,,,2026-12-20T18:05:00,NFL,prop,Tyrone Tracy Jr. Over 1.5 receptions,Cleveland Browns at New York Giants,DraftKings,+148,+144,+147,1.6,0.6,0.25,LOSS,-0.25
@@ -92,5 +92,5 @@ c7e3c,2026-12-20T22:20:03,2026-12-20T22:25:05+00:00,https://x.com/tidbitsbets/st
 48df8,2026-12-20T23:20:03,2026-12-20T23:25:05+00:00,https://x.com/tidbitsbets/status/2134792232343363934,2026-12-21T01:10:00,NBA,game,Milwaukee Bucks moneyline,Golden State Warriors at Milwaukee Bucks,FanDuel,+164,+158,+291,2.4,-32.5,0.35,LOSS,-0.35
 0cc3a,2026-12-21T00:00:03,2026-12-21T00:05:05+00:00,https://x.com/tidbitsbets/status/2134802299708932183,2026-12-21T01:10:00,NBA,prop,Ausar Thompson Under 11.5 points,Detroit Pistons at Boston Celtics,BetMGM,-120,-128,-132,2.6,3.7,0.75,LOSS,-0.75
 9bcda,2026-12-21T00:00:03,2026-12-21T00:05:05+00:00,https://x.com/tidbitsbets/status/2134802299708932183,2026-12-21T01:10:00,NBA,prop,Tyler Herro Over 20.5 points,Golden State Warriors at Milwaukee Bucks,BetMGM,-105,-109,,1.4,,0.35,VOID,0.0
-b8b9e,2026-12-21T00:20:03,2026-12-21T00:25:05+00:00,https://x.com/tidbitsbets/status/2134807333771338010,2026-12-21T03:10:00,NBA,prop,Brandon Ingram Under 5.5 rebounds,Indiana Pacers at Los Angeles Clippers,BetMGM,-115,-119,-119,1.5,1.5,0.45,OPEN,
-aca1e,2026-12-21T00:20:03,2026-12-21T00:25:05+00:00,https://x.com/tidbitsbets/status/2134807333771338010,2026-12-21T03:10:00,NBA,prop,Darius Garland Under 6.5 assists,Indiana Pacers at Los Angeles Clippers,DraftKings,-106,-110,-101,1.4,-2.4,0.4,OPEN,
+b8b9e,2026-12-21T00:20:03,2026-12-21T00:25:05+00:00,https://x.com/tidbitsbets/status/2134807333771338010,2026-12-21T03:10:00,NBA,prop,Brandon Ingram Under 5.5 rebounds,Indiana Pacers at Los Angeles Clippers,BetMGM,-115,-119,-119,1.5,1.5,0.45,WIN,0.39
+aca1e,2026-12-21T00:20:03,2026-12-21T00:25:05+00:00,https://x.com/tidbitsbets/status/2134807333771338010,2026-12-21T03:10:00,NBA,prop,Darius Garland Under 6.5 assists,Indiana Pacers at Los Angeles Clippers,DraftKings,-106,-110,-101,1.4,-2.4,0.4,LOSS,-0.4
