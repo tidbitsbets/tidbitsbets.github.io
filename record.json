@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T23:45+00:00",
+ "updated": "2026-12-22T00:05+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 116,
-  "valued": 93,
+  "valued": 95,
   "clv": 1.5,
   "pm": 1.2,
   "beat_close": 72,
@@ -12,12 +12,12 @@
   "pushes": 0,
   "units": -3.9,
   "risked": 54.4,
-  "clv_exact": 1.5441,
-  "pm_exact": 1.2321
+  "clv_exact": 1.4758,
+  "pm_exact": 1.2101
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 93,
+  "n": 95,
   "target": 150
  },
  "groups": [
@@ -39,8 +39,8 @@
   {
    "name": "NCAAM games",
    "picks": 24,
-   "valued": 20,
-   "clv": 2.9,
+   "valued": 22,
+   "clv": 2.4,
    "pm": 1.5,
    "beat_close": 17,
    "wins": 12,
@@ -48,8 +48,8 @@
    "pushes": 0,
    "units": -0.1,
    "risked": 14.3,
-   "clv_exact": 2.85,
-   "pm_exact": 1.4869
+   "clv_exact": 2.4364,
+   "pm_exact": 1.4681
   },
   {
    "name": "NFL props",
@@ -205,7 +205,9 @@
   1.58,
   1.58,
   1.59,
-  1.54
+  1.54,
+  1.5,
+  1.48
  ],
  "picks": [
   {
@@ -227,7 +229,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 7.8 points in 21 minutes (recent average 8.0 in 21), 69% to go under.\nInjuries: Miami Heat: no key players out. Chicago Bulls: Caleb Wilson, Jalen Smith out."
+   "note": "Stats agree: we project 7.8 points in 21 minutes (recent average 8.0 in 21), 69% to go under.\nInjuries: Miami Heat: no key players out. Chicago Bulls: Caleb Wilson, Jalen Smith out.",
+   "post": "2135159657924592013",
+   "posted_utc": "2026-12-21T23:45:06+00:00"
   },
   {
    "id": "2b9bd",
@@ -399,14 +403,14 @@
    "book": "FanDuel",
    "price": "+160",
    "fair": 2.56,
-   "close": null,
+   "close": 2.62,
    "edge": 1.5,
    "sources": "BetOnline, Pinnacle",
    "units": 0.25,
    "start": "Dec 21, 7:00 PM ET",
    "start_utc": "2026-12-22T00:00:00+00:00",
    "picked_utc": "2026-12-21T22:20:04.029305+00:00",
-   "clv": null,
+   "clv": -0.9,
    "result": "OPEN",
    "units_won": null,
    "note": "",
@@ -583,14 +587,14 @@
    "book": "FanDuel",
    "price": "-169",
    "fair": 1.57,
-   "close": null,
+   "close": 1.63,
    "edge": 1.2,
    "sources": "BetOnline, Pinnacle",
    "units": 0.5,
    "start": "Dec 21, 7:00 PM ET",
    "start_utc": "2026-12-22T00:00:00+00:00",
    "picked_utc": "2026-12-21T21:20:03.527672+00:00",
-   "clv": null,
+   "clv": -2.5,
    "result": "OPEN",
    "units_won": null,
    "note": "",
