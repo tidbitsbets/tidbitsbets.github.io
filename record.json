@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:25+00:00",
+ "updated": "2026-12-22T22:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 124,
@@ -249,7 +249,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2135501918319288825",
+   "posted_utc": "2026-12-22T22:25:07+00:00"
   },
   {
    "id": "08a6d",
@@ -270,7 +272,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2135501918319288825",
+   "posted_utc": "2026-12-22T22:25:07+00:00"
   },
   {
    "id": "4f0e5",
