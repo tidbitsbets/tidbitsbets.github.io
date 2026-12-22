@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-22T03:25+00:00",
+ "updated": "2026-12-22T03:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 120,
-  "valued": 112,
-  "clv": 1.4,
+  "valued": 113,
+  "clv": 1.3,
   "pm": 1.1,
   "beat_close": 85,
-  "wins": 60,
-  "losses": 51,
+  "wins": 61,
+  "losses": 53,
   "pushes": 0,
-  "units": -2.0,
-  "risked": 63.4,
-  "clv_exact": 1.4179,
-  "pm_exact": 1.0626
+  "units": -2.8,
+  "risked": 64.7,
+  "clv_exact": 1.3469,
+  "pm_exact": 1.0627
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 112,
+  "n": 113,
   "target": 150
  },
  "groups": [
   {
    "name": "NBA props",
    "picks": 75,
-   "valued": 71,
-   "clv": 1.7,
+   "valued": 72,
+   "clv": 1.6,
    "pm": 1.1,
    "beat_close": 53,
-   "wins": 36,
-   "losses": 32,
+   "wins": 37,
+   "losses": 34,
    "pushes": 0,
-   "units": -2.8,
-   "risked": 39.0,
-   "clv_exact": 1.7465,
-   "pm_exact": 1.104
+   "units": -3.5,
+   "risked": 40.4,
+   "clv_exact": 1.6306,
+   "pm_exact": 1.1129
   },
   {
    "name": "NCAAM games",
@@ -224,7 +224,8 @@
   1.31,
   1.31,
   1.32,
-  1.42
+  1.42,
+  1.35
  ],
  "picks": [
   {
@@ -236,14 +237,14 @@
    "book": "FanDuel",
    "price": "+100",
    "fair": 1.96,
-   "close": null,
+   "close": 2.14,
    "edge": 2.1,
    "sources": "BetOnline, Pinnacle",
    "units": 0.5,
    "start": "Dec 21, 10:40 PM ET",
    "start_utc": "2026-12-22T03:40:00+00:00",
    "picked_utc": "2026-12-22T02:40:02.492858+00:00",
-   "clv": null,
+   "clv": -6.6,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats do NOT agree: we project 10.5 points in 28 minutes (recent average 8.8 in 26), 43% to go over.\nInjuries: LA Clippers: Darius Garland out. Denver Nuggets: Trevon Brazile out.",
@@ -451,8 +452,8 @@
    "start_utc": "2026-12-22T01:10:00+00:00",
    "picked_utc": "2026-12-21T22:20:04.029305+00:00",
    "clv": -7.2,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.55,
    "note": "Stats agree: we project 3.8 rebounds in 31 minutes (recent average 3.8 in 29), 49% to go over.\nInjuries: New Orleans Pelicans: Julian Reese out; Michael Porter Jr., Trendon Watford questionable. Memphis Grizzlies: Ty Jerome out; Cameron Boozer, Isaiah Stewart questionable.",
    "post": "2135139525219303644",
    "posted_utc": "2026-12-21T22:25:06+00:00"
@@ -474,8 +475,8 @@
    "start_utc": "2026-12-22T01:10:00+00:00",
    "picked_utc": "2026-12-21T22:20:04.029305+00:00",
    "clv": -2.2,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.26,
    "note": "Stats do NOT agree: we project 3.5 assists in 31 minutes (recent average 3.4 in 30), 44% to go over.\nInjuries: New Orleans Pelicans: Julian Reese out; Michael Porter Jr., Trendon Watford questionable. Memphis Grizzlies: Ty Jerome out; Cameron Boozer, Isaiah Stewart questionable.",
    "post": "2135139525219303644",
    "posted_utc": "2026-12-21T22:25:06+00:00"
@@ -497,8 +498,8 @@
    "start_utc": "2026-12-22T01:10:00+00:00",
    "picked_utc": "2026-12-21T22:20:04.029305+00:00",
    "clv": -1.3,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.5,
    "note": "Stats agree: we project 21.2 points in 31 minutes (recent average 18.0 in 29), 65% to go under.\nInjuries: San Antonio Spurs: Victor Wembanyama, Devin Vassell, De'Aaron Fox, Keldon Johnson out. Milwaukee Bucks: Tyler Herro, Kyle Kuzma, Jaime Jaquez Jr., Myles Turner out.",
    "post": "2135139525219303644",
    "posted_utc": "2026-12-21T22:25:06+00:00"
