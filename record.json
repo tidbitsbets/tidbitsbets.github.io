@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-22T03:05+00:00",
+ "updated": "2026-12-22T03:25+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 120,
-  "valued": 111,
-  "clv": 1.3,
+  "valued": 112,
+  "clv": 1.4,
   "pm": 1.1,
-  "beat_close": 84,
-  "wins": 56,
-  "losses": 50,
+  "beat_close": 85,
+  "wins": 60,
+  "losses": 51,
   "pushes": 0,
-  "units": -3.6,
-  "risked": 60.4,
-  "clv_exact": 1.3216,
-  "pm_exact": 1.0545
+  "units": -2.0,
+  "risked": 63.4,
+  "clv_exact": 1.4179,
+  "pm_exact": 1.0626
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 111,
+  "n": 112,
   "target": 150
  },
  "groups": [
   {
    "name": "NBA props",
    "picks": 75,
-   "valued": 70,
-   "clv": 1.6,
+   "valued": 71,
+   "clv": 1.7,
    "pm": 1.1,
-   "beat_close": 52,
-   "wins": 32,
-   "losses": 31,
+   "beat_close": 53,
+   "wins": 36,
+   "losses": 32,
    "pushes": 0,
-   "units": -4.3,
-   "risked": 36.0,
-   "clv_exact": 1.5986,
-   "pm_exact": 1.0789
+   "units": -2.8,
+   "risked": 39.0,
+   "clv_exact": 1.7465,
+   "pm_exact": 1.104
   },
   {
    "name": "NCAAM games",
@@ -223,7 +223,8 @@
   1.31,
   1.31,
   1.31,
-  1.32
+  1.32,
+  1.42
  ],
  "picks": [
   {
@@ -258,14 +259,14 @@
    "book": "DraftKings",
    "price": "-125",
    "fair": 1.72,
-   "close": null,
+   "close": 1.61,
    "edge": 4.7,
    "sources": "BetOnline, Pinnacle",
    "units": 1.45,
    "start": "Dec 21, 10:10 PM ET",
    "start_utc": "2026-12-22T03:10:00+00:00",
    "picked_utc": "2026-12-22T02:00:02.302197+00:00",
-   "clv": null,
+   "clv": 12.1,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats do NOT agree: we project 8.1 assists in 32 minutes (recent average 7.8 in 32), 54% to go over.\nInjuries: Los Angeles Lakers: no key players out. Indiana Pacers: Tyrese Haliburton, Quenton Jackson out; Johnny Furphy, T.J. McConnell questionable.",
@@ -289,8 +290,8 @@
    "start_utc": "2026-12-22T00:40:00+00:00",
    "picked_utc": "2026-12-22T00:20:03.958926+00:00",
    "clv": null,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.67,
    "note": "Stats agree: we project 8.7 assists in 28 minutes (recent average 8.5 in 29), 62% to go over.\nInjuries: Miami Heat: no key players out. Chicago Bulls: Caleb Wilson, Jalen Smith out.",
    "post": "2135169725294395448",
    "posted_utc": "2026-12-22T00:25:06+00:00"
@@ -312,8 +313,8 @@
    "start_utc": "2026-12-22T00:40:00+00:00",
    "picked_utc": "2026-12-22T00:20:03.958926+00:00",
    "clv": null,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.26,
    "note": "Stats agree: we project 15.7 points in 27 minutes (recent average 16.2 in 28), 54% to go under.\nInjuries: Miami Heat: no key players out. Chicago Bulls: Caleb Wilson, Jalen Smith out.",
    "post": "2135169725294395448",
    "posted_utc": "2026-12-22T00:25:06+00:00"
@@ -335,8 +336,8 @@
    "start_utc": "2026-12-22T00:40:00+00:00",
    "picked_utc": "2026-12-21T23:40:03.844451+00:00",
    "clv": 2.7,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.5,
    "note": "Stats agree: we project 7.8 points in 21 minutes (recent average 8.0 in 21), 69% to go under.\nInjuries: Miami Heat: no key players out. Chicago Bulls: Caleb Wilson, Jalen Smith out.",
    "post": "2135159657924592013",
    "posted_utc": "2026-12-21T23:45:06+00:00"
@@ -542,8 +543,8 @@
    "start_utc": "2026-12-22T00:40:00+00:00",
    "picked_utc": "2026-12-21T21:40:03.521715+00:00",
    "clv": 3.4,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.56,
    "note": "Stats agree: we project 3.2 rebounds in 33 minutes (recent average 3.3 in 32), 61% to go under.\nInjuries: Brooklyn Nets: Trey Murphy III, Mikel Brown Jr., Day'Ron Sharpe, Nolan Traore, Ben Saraf, Drake Powell out. Portland Trail Blazers: Damian Lillard out; Jrue Holiday questionable.",
    "post": "2135129457463587242",
    "posted_utc": "2026-12-21T21:45:06+00:00"
@@ -565,8 +566,8 @@
    "start_utc": "2026-12-22T00:40:00+00:00",
    "picked_utc": "2026-12-21T21:40:03.521715+00:00",
    "clv": 0.4,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.57,
    "note": "Stats do NOT agree: we project 4.9 assists in 21 minutes (recent average 5.2 in 21), 48% to go under.\nInjuries: Miami Heat: Andrew Wiggins questionable. Chicago Bulls: Caleb Wilson, Jalen Smith out.",
    "post": "2135129457463587242",
    "posted_utc": "2026-12-21T21:45:06+00:00"
