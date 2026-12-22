@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T23:05+00:00",
+ "updated": "2026-12-22T23:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 124,
+  "picks": 125,
   "valued": 115,
   "clv": 1.3,
   "pm": 1.0,
@@ -68,7 +68,7 @@
   },
   {
    "name": "NBA games",
-   "picks": 7,
+   "picks": 8,
    "valued": 7,
    "clv": -6.8,
    "pm": 10.3,
@@ -230,6 +230,27 @@
   1.31
  ],
  "picks": [
+  {
+   "id": "27c4c",
+   "sport": "NBA",
+   "kind": "game",
+   "bet": "Toronto Raptors moneyline",
+   "matchup": "Toronto Raptors at Washington Wizards",
+   "book": "FanDuel",
+   "price": "-108",
+   "fair": 1.91,
+   "close": null,
+   "edge": 1.1,
+   "sources": "BetOnline, Pinnacle, the betting exchanges",
+   "units": 0.3,
+   "start": "Dec 22, 7:10 PM ET",
+   "start_utc": "2026-12-23T00:10:00+00:00",
+   "picked_utc": "2026-12-22T23:20:03.933909+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
   {
    "id": "224f2",
    "sport": "NCAAM",
