@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T20:25+00:00",
+ "updated": "2026-12-23T20:45+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 127,
+  "picks": 128,
   "valued": 119,
   "clv": 1.3,
   "pm": 1.0,
@@ -38,7 +38,7 @@
   },
   {
    "name": "NCAAM games",
-   "picks": 30,
+   "picks": 31,
    "valued": 28,
    "clv": 2.2,
    "pm": 1.2,
@@ -234,6 +234,27 @@
   1.35
  ],
  "picks": [
+  {
+   "id": "6594c",
+   "sport": "NCAAM",
+   "kind": "game",
+   "bet": "Marquette Golden Eagles moneyline",
+   "matchup": "Marquette Golden Eagles at Butler Bulldogs",
+   "book": "FanDuel",
+   "price": "-312",
+   "fair": 1.3,
+   "close": null,
+   "edge": 1.9,
+   "sources": "BetOnline, Pinnacle, the betting exchanges",
+   "units": 1.5,
+   "start": "Dec 23, 6:00 PM ET",
+   "start_utc": "2026-12-23T23:00:00+00:00",
+   "picked_utc": "2026-12-23T20:40:03.766568+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
   {
    "id": "cb789",
    "sport": "NCAAM",
