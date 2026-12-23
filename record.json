@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-23T22:45+00:00",
+ "updated": "2026-12-23T23:05+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 128,
-  "valued": 119,
+  "valued": 120,
   "clv": 1.3,
   "pm": 1.0,
-  "beat_close": 90,
+  "beat_close": 91,
   "wins": 65,
   "losses": 57,
   "pushes": 0,
   "units": -3.2,
   "risked": 71.1,
-  "clv_exact": 1.3454,
-  "pm_exact": 1.0123
+  "clv_exact": 1.3425,
+  "pm_exact": 1.0038
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 119,
+  "n": 120,
   "target": 150
  },
  "groups": [
@@ -39,17 +39,17 @@
   {
    "name": "NCAAM games",
    "picks": 31,
-   "valued": 28,
-   "clv": 2.2,
+   "valued": 29,
+   "clv": 2.1,
    "pm": 1.2,
-   "beat_close": 22,
+   "beat_close": 23,
    "wins": 17,
    "losses": 10,
    "pushes": 0,
    "units": -0.5,
    "risked": 19.8,
-   "clv_exact": 2.1643,
-   "pm_exact": 1.2168
+   "clv_exact": 2.1241,
+   "pm_exact": 1.1768
   },
   {
    "name": "NFL props",
@@ -231,7 +231,8 @@
   1.32,
   1.31,
   1.32,
-  1.35
+  1.35,
+  1.34
  ],
  "picks": [
   {
@@ -243,14 +244,14 @@
    "book": "FanDuel",
    "price": "-312",
    "fair": 1.3,
-   "close": null,
+   "close": 1.31,
    "edge": 1.9,
    "sources": "BetOnline, Pinnacle, the betting exchanges",
    "units": 1.5,
    "start": "Dec 23, 6:00 PM ET",
    "start_utc": "2026-12-23T23:00:00+00:00",
    "picked_utc": "2026-12-23T20:40:03.766568+00:00",
-   "clv": null,
+   "clv": 1.0,
    "result": "OPEN",
    "units_won": null,
    "note": "",
