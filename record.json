@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:45+00:00",
+ "updated": "2026-12-24T15:05+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 129,
@@ -7,11 +7,11 @@
   "clv": 1.3,
   "pm": 1.0,
   "beat_close": 92,
-  "wins": 67,
+  "wins": 68,
   "losses": 57,
   "pushes": 0,
-  "units": -2.5,
-  "risked": 73.4,
+  "units": -2.1,
+  "risked": 73.9,
   "clv_exact": 1.2852,
   "pm_exact": 0.9931
  },
@@ -28,11 +28,11 @@
    "clv": 1.5,
    "pm": 1.1,
    "beat_close": 53,
-   "wins": 38,
+   "wins": 39,
    "losses": 35,
    "pushes": 0,
-   "units": -2.9,
-   "risked": 42.4,
+   "units": -2.5,
+   "risked": 42.9,
    "clv_exact": 1.537,
    "pm_exact": 1.1134
   },
@@ -254,8 +254,8 @@
    "start_utc": "2026-12-24T03:40:00+00:00",
    "picked_utc": "2026-12-24T02:40:04.599092+00:00",
    "clv": -5.2,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.37,
    "note": "Stats agree: we project 5.1 assists in 32 minutes (recent average 4.7 in 32), 70% to go over.\nInjuries: LA Clippers: Keaton Wagler out. Golden State Warriors: De'Anthony Melton out; Stephen Curry, Draymond Green questionable.",
    "post": "2135929740619854011",
    "posted_utc": "2026-12-24T02:45:08+00:00"
