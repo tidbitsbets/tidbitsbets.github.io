@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:05+00:00",
+ "updated": "2026-12-24T01:25+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 128,
@@ -7,11 +7,11 @@
   "clv": 1.3,
   "pm": 1.0,
   "beat_close": 92,
-  "wins": 65,
+  "wins": 66,
   "losses": 57,
   "pushes": 0,
-  "units": -3.2,
-  "risked": 71.1,
+  "units": -2.7,
+  "risked": 72.6,
   "clv_exact": 1.3388,
   "pm_exact": 0.9955
  },
@@ -43,11 +43,11 @@
    "clv": 2.1,
    "pm": 1.1,
    "beat_close": 24,
-   "wins": 17,
+   "wins": 18,
    "losses": 10,
    "pushes": 0,
-   "units": -0.5,
-   "risked": 19.8,
+   "units": -0.0,
+   "risked": 21.2,
    "clv_exact": 2.0833,
    "pm_exact": 1.1398
   },
@@ -253,8 +253,8 @@
    "start_utc": "2026-12-23T23:00:00+00:00",
    "picked_utc": "2026-12-23T20:40:03.766568+00:00",
    "clv": 1.0,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.48,
    "note": "",
    "post": "2135839137945075722",
    "posted_utc": "2026-12-23T20:45:07+00:00"
