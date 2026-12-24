@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-24T03:25+00:00",
+ "updated": "2026-12-24T03:45+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 129,
-  "valued": 121,
+  "valued": 122,
   "clv": 1.3,
   "pm": 1.0,
   "beat_close": 92,
-  "wins": 66,
+  "wins": 67,
   "losses": 57,
   "pushes": 0,
-  "units": -2.7,
-  "risked": 72.6,
-  "clv_exact": 1.3388,
-  "pm_exact": 0.9955
+  "units": -2.5,
+  "risked": 73.4,
+  "clv_exact": 1.2852,
+  "pm_exact": 0.9931
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 121,
+  "n": 122,
   "target": 150
  },
  "groups": [
   {
    "name": "NBA props",
    "picks": 76,
-   "valued": 72,
-   "clv": 1.6,
+   "valued": 73,
+   "clv": 1.5,
    "pm": 1.1,
    "beat_close": 53,
    "wins": 38,
@@ -33,8 +33,8 @@
    "pushes": 0,
    "units": -2.9,
    "risked": 42.4,
-   "clv_exact": 1.6306,
-   "pm_exact": 1.1129
+   "clv_exact": 1.537,
+   "pm_exact": 1.1134
   },
   {
    "name": "NCAAM games",
@@ -43,11 +43,11 @@
    "clv": 2.1,
    "pm": 1.1,
    "beat_close": 24,
-   "wins": 18,
+   "wins": 19,
    "losses": 10,
    "pushes": 0,
-   "units": -0.0,
-   "risked": 21.2,
+   "units": 0.2,
+   "risked": 22.1,
    "clv_exact": 2.0833,
    "pm_exact": 1.1398
   },
@@ -233,7 +233,8 @@
   1.32,
   1.35,
   1.34,
-  1.34
+  1.34,
+  1.29
  ],
  "picks": [
   {
@@ -245,14 +246,14 @@
    "book": "BetMGM",
    "price": "-135",
    "fair": 1.72,
-   "close": null,
+   "close": 1.84,
    "edge": 1.4,
    "sources": "BetOnline, Pinnacle",
    "units": 0.5,
    "start": "Dec 23, 10:40 PM ET",
    "start_utc": "2026-12-24T03:40:00+00:00",
    "picked_utc": "2026-12-24T02:40:04.599092+00:00",
-   "clv": null,
+   "clv": -5.2,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats agree: we project 5.1 assists in 32 minutes (recent average 4.7 in 32), 70% to go over.\nInjuries: LA Clippers: Keaton Wagler out. Golden State Warriors: De'Anthony Melton out; Stephen Curry, Draymond Green questionable.",
@@ -299,8 +300,8 @@
    "start_utc": "2026-12-24T01:00:00+00:00",
    "picked_utc": "2026-12-23T17:40:03.741373+00:00",
    "clv": 0.9,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.26,
    "note": "",
    "post": "2135793841202405883",
    "posted_utc": "2026-12-23T17:45:07+00:00"
