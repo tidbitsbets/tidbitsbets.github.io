@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T22:05+00:00",
+ "updated": "2026-12-24T22:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 129,
+  "picks": 131,
   "valued": 122,
   "clv": 1.3,
   "pm": 1.0,
@@ -53,7 +53,7 @@
   },
   {
    "name": "NFL props",
-   "picks": 12,
+   "picks": 14,
    "valued": 9,
    "clv": 1.2,
    "pm": 1.3,
@@ -237,6 +237,48 @@
   1.29
  ],
  "picks": [
+  {
+   "id": "cd256",
+   "sport": "NFL",
+   "kind": "prop",
+   "bet": "Eli Stowers Under 1.5 receptions",
+   "matchup": "Houston Texans at Philadelphia Eagles",
+   "book": "DraftKings",
+   "price": "-122",
+   "fair": 1.78,
+   "close": null,
+   "edge": 2.2,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.65,
+   "start": "Dec 24, 8:15 PM ET",
+   "start_utc": "2026-12-25T01:15:00+00:00",
+   "picked_utc": "2026-12-24T22:20:03.560951+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
+  {
+   "id": "01383",
+   "sport": "NFL",
+   "kind": "prop",
+   "bet": "Nico Collins Under 4.5 receptions",
+   "matchup": "Houston Texans at Philadelphia Eagles",
+   "book": "DraftKings",
+   "price": "-127",
+   "fair": 1.77,
+   "close": null,
+   "edge": 1.1,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.35,
+   "start": "Dec 24, 8:15 PM ET",
+   "start_utc": "2026-12-25T01:15:00+00:00",
+   "picked_utc": "2026-12-24T22:20:03.560951+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
   {
    "id": "5657b",
    "sport": "NBA",
