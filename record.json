@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T02:25+00:00",
+ "updated": "2026-12-24T02:45+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 128,
+  "picks": 129,
   "valued": 121,
   "clv": 1.3,
   "pm": 1.0,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 75,
+   "picks": 76,
    "valued": 72,
    "clv": 1.6,
    "pm": 1.1,
@@ -236,6 +236,27 @@
   1.34
  ],
  "picks": [
+  {
+   "id": "5657b",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Yaxel Lendeborg Over 3.5 assists",
+   "matchup": "Golden State Warriors at Los Angeles Clippers",
+   "book": "BetMGM",
+   "price": "-135",
+   "fair": 1.72,
+   "close": null,
+   "edge": 1.4,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.5,
+   "start": "Dec 23, 10:40 PM ET",
+   "start_utc": "2026-12-24T03:40:00+00:00",
+   "picked_utc": "2026-12-24T02:40:04.599092+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats agree: we project 5.1 assists in 32 minutes (recent average 4.7 in 32), 70% to go over.\nInjuries: LA Clippers: Keaton Wagler out. Golden State Warriors: De'Anthony Melton out; Stephen Curry, Draymond Green questionable."
+  },
   {
    "id": "6594c",
    "sport": "NCAAM",
