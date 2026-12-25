@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T20:45+00:00",
+ "updated": "2026-12-25T21:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 139,
+  "picks": 140,
   "valued": 131,
   "clv": 1.2,
   "pm": 0.9,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 81,
+   "picks": 82,
    "valued": 78,
    "clv": 1.5,
    "pm": 1.0,
@@ -246,6 +246,27 @@
   1.2
  ],
  "picks": [
+  {
+   "id": "4a46e",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Quentin Grimes Over 17.5 points",
+   "matchup": "Philadelphia 76ers at Los Angeles Lakers",
+   "book": "BetMGM",
+   "price": "+105",
+   "fair": 2.0,
+   "close": null,
+   "edge": 2.5,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.6,
+   "start": "Dec 25, 5:00 PM ET",
+   "start_utc": "2026-12-25T22:00:00+00:00",
+   "picked_utc": "2026-12-25T21:00:03.764159+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 12.5 points in 28 minutes (recent average 12.6 in 29), 20% to go over.\nInjuries: Los Angeles Lakers: Luka Dončić out. Philadelphia 76ers: Joel Embiid out."
+  },
   {
    "id": "16da7",
    "sport": "NFL",
