@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:05+00:00",
+ "updated": "2026-12-25T00:25+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 132,
@@ -256,7 +256,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": ""
+   "note": "",
+   "post": "2136251856447848716",
+   "posted_utc": "2026-12-25T00:05:06+00:00"
   },
   {
    "id": "cd256",
