@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T18:25+00:00",
+ "updated": "2026-12-25T18:45+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 138,
+  "picks": 139,
   "valued": 128,
   "clv": 1.2,
   "pm": 1.0,
@@ -53,7 +53,7 @@
   },
   {
    "name": "NFL props",
-   "picks": 15,
+   "picks": 16,
    "valued": 12,
    "clv": 0.6,
    "pm": 1.5,
@@ -244,6 +244,27 @@
  ],
  "picks": [
   {
+   "id": "16da7",
+   "sport": "NFL",
+   "kind": "prop",
+   "bet": "Adam Trautman Under 1.5 receptions",
+   "matchup": "Buffalo Bills at Denver Broncos",
+   "book": "DraftKings",
+   "price": "-182",
+   "fair": 1.52,
+   "close": null,
+   "edge": 2.0,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.9,
+   "start": "Dec 25, 4:30 PM ET",
+   "start_utc": "2026-12-25T21:30:00+00:00",
+   "picked_utc": "2026-12-25T18:40:03.687318+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
+  {
    "id": "1079f",
    "sport": "NBA",
    "kind": "prop",
@@ -262,7 +283,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 11.4 points in 24 minutes (recent average 14.0 in 25), 63% to go under.\nInjuries: Boston Celtics: no key players out. Miami Heat: no key players out."
+   "note": "Stats agree: we project 11.4 points in 24 minutes (recent average 14.0 in 25), 63% to go under.\nInjuries: Boston Celtics: no key players out. Miami Heat: no key players out.",
+   "post": "2136528679677087977",
+   "posted_utc": "2026-12-25T18:25:06+00:00"
   },
   {
    "id": "766b5",
@@ -283,7 +306,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 6.2 points in 21 minutes (recent average 6.0 in 21), 55% to go under.\nInjuries: Boston Celtics: no key players out. Miami Heat: no key players out."
+   "note": "Stats agree: we project 6.2 points in 21 minutes (recent average 6.0 in 21), 55% to go under.\nInjuries: Boston Celtics: no key players out. Miami Heat: no key players out.",
+   "post": "2136528679677087977",
+   "posted_utc": "2026-12-25T18:25:06+00:00"
   },
   {
    "id": "f4d1e",
@@ -304,7 +329,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 18.3 points in 32 minutes (recent average 19.0 in 32), 61% to go under.\nInjuries: Boston Celtics: no key players out. Miami Heat: no key players out."
+   "note": "Stats agree: we project 18.3 points in 32 minutes (recent average 19.0 in 32), 61% to go under.\nInjuries: Boston Celtics: no key players out. Miami Heat: no key players out.",
+   "post": "2136528679677087977",
+   "posted_utc": "2026-12-25T18:25:06+00:00"
   },
   {
    "id": "89a7c",
