@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:45+00:00",
+ "updated": "2026-12-25T20:05+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 139,
@@ -8,10 +8,10 @@
   "pm": 0.9,
   "beat_close": 97,
   "wins": 71,
-  "losses": 57,
+  "losses": 59,
   "pushes": 0,
-  "units": -0.9,
-  "risked": 75.2,
+  "units": -1.5,
+  "risked": 75.8,
   "clv_exact": 1.2015,
   "pm_exact": 0.9355
  },
@@ -29,10 +29,10 @@
    "pm": 1.0,
    "beat_close": 57,
    "wins": 39,
-   "losses": 35,
+   "losses": 37,
    "pushes": 0,
-   "units": -2.5,
-   "risked": 42.9,
+   "units": -3.1,
+   "risked": 43.5,
    "clv_exact": 1.5321,
    "pm_exact": 1.0479
   },
@@ -378,8 +378,8 @@
    "start_utc": "2026-12-25T17:00:00+00:00",
    "picked_utc": "2026-12-25T15:00:03.219774+00:00",
    "clv": 1.7,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.35,
    "note": "Stats agree: we project 6.6 rebounds in 33 minutes (recent average 6.4 in 33), 65% to go under.\nInjuries: New York Knicks: Landry Shamet, Miles McBride out. San Antonio Spurs: De'Aaron Fox, Keldon Johnson out.",
    "post": "2136478351116099674",
    "posted_utc": "2026-12-25T15:05:07+00:00"
@@ -401,8 +401,8 @@
    "start_utc": "2026-12-25T17:00:00+00:00",
    "picked_utc": "2026-12-25T15:00:03.219774+00:00",
    "clv": 1.2,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "LOSS",
+   "units_won": -0.25,
    "note": "Stats do NOT agree: we project 5.2 rebounds in 24 minutes (recent average 5.7 in 24), 45% to go under.\nInjuries: New York Knicks: Landry Shamet, Miles McBride out. San Antonio Spurs: De'Aaron Fox, Keldon Johnson out.",
    "post": "2136478351116099674",
    "posted_utc": "2026-12-25T15:05:07+00:00"
