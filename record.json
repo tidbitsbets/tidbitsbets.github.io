@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T17:45+00:00",
+ "updated": "2026-12-25T18:05+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 135,
-  "valued": 127,
+  "valued": 128,
   "clv": 1.2,
   "pm": 1.0,
   "beat_close": 95,
@@ -12,12 +12,12 @@
   "pushes": 0,
   "units": -0.9,
   "risked": 75.2,
-  "clv_exact": 1.2291,
-  "pm_exact": 0.9601
+  "clv_exact": 1.1953,
+  "pm_exact": 0.955
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 127,
+  "n": 128,
   "target": 150
  },
  "groups": [
@@ -84,17 +84,17 @@
   {
    "name": "NFL games",
    "picks": 2,
-   "valued": 1,
-   "clv": 5.2,
-   "pm": 0.0,
+   "valued": 2,
+   "clv": 1.1,
+   "pm": 8.3,
    "beat_close": 1,
    "wins": 0,
    "losses": 1,
    "pushes": 0,
    "units": -0.2,
    "risked": 0.2,
-   "clv_exact": 5.2,
-   "pm_exact": 0.0
+   "clv_exact": 1.05,
+   "pm_exact": 8.3
   },
   {
    "name": "NCAAF games",
@@ -239,7 +239,8 @@
   1.28,
   1.23,
   1.23,
-  1.23
+  1.23,
+  1.2
  ],
  "picks": [
   {
@@ -251,14 +252,14 @@
    "book": "BetMGM",
    "price": "-110",
    "fair": 1.89,
-   "close": null,
+   "close": 1.97,
    "edge": 1.1,
    "sources": "BetOnline, Pinnacle",
    "units": 0.3,
    "start": "Dec 25, 1:00 PM ET",
    "start_utc": "2026-12-25T18:00:00+00:00",
    "picked_utc": "2026-12-25T15:20:03.742823+00:00",
-   "clv": null,
+   "clv": -3.1,
    "result": "OPEN",
    "units_won": null,
    "note": "",
