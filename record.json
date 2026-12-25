@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T14:45+00:00",
+ "updated": "2026-12-25T15:05+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 132,
+  "picks": 134,
   "valued": 125,
   "clv": 1.2,
   "pm": 1.0,
@@ -23,7 +23,7 @@
  "groups": [
   {
    "name": "NBA props",
-   "picks": 76,
+   "picks": 78,
    "valued": 73,
    "clv": 1.5,
    "pm": 1.1,
@@ -240,6 +240,48 @@
   1.23
  ],
  "picks": [
+  {
+   "id": "9f930",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Josh Hart Under 7.5 rebounds",
+   "matchup": "San Antonio Spurs at New York Knicks",
+   "book": "BetMGM",
+   "price": "-130",
+   "fair": 1.75,
+   "close": null,
+   "edge": 1.1,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.35,
+   "start": "Dec 25, 12:00 PM ET",
+   "start_utc": "2026-12-25T17:00:00+00:00",
+   "picked_utc": "2026-12-25T15:00:03.219774+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats agree: we project 6.6 rebounds in 33 minutes (recent average 6.4 in 33), 65% to go under.\nInjuries: New York Knicks: Landry Shamet, Miles McBride out. San Antonio Spurs: De'Aaron Fox, Keldon Johnson out."
+  },
+  {
+   "id": "92e98",
+   "sport": "NBA",
+   "kind": "prop",
+   "bet": "Tobias Harris Under 4.5 rebounds",
+   "matchup": "San Antonio Spurs at New York Knicks",
+   "book": "BetMGM",
+   "price": "-105",
+   "fair": 1.93,
+   "close": null,
+   "edge": 1.0,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.25,
+   "start": "Dec 25, 12:00 PM ET",
+   "start_utc": "2026-12-25T17:00:00+00:00",
+   "picked_utc": "2026-12-25T15:00:03.219774+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": "Stats do NOT agree: we project 5.2 rebounds in 24 minutes (recent average 5.7 in 24), 45% to go under.\nInjuries: New York Knicks: Landry Shamet, Miles McBride out. San Antonio Spurs: De'Aaron Fox, Keldon Johnson out."
+  },
   {
    "id": "be90a",
    "sport": "NFL",
