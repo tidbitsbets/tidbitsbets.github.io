@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:05+00:00",
+ "updated": "2026-12-25T21:25+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 140,
@@ -7,11 +7,11 @@
   "clv": 1.2,
   "pm": 0.9,
   "beat_close": 97,
-  "wins": 71,
+  "wins": 72,
   "losses": 59,
   "pushes": 0,
-  "units": -1.5,
-  "risked": 75.8,
+  "units": -1.2,
+  "risked": 76.2,
   "clv_exact": 1.2015,
   "pm_exact": 0.9355
  },
@@ -88,11 +88,11 @@
    "clv": 1.1,
    "pm": 8.3,
    "beat_close": 1,
-   "wins": 0,
+   "wins": 1,
    "losses": 1,
    "pushes": 0,
-   "units": -0.2,
-   "risked": 0.2,
+   "units": 0.1,
+   "risked": 0.5,
    "clv_exact": 1.05,
    "pm_exact": 8.3
   },
@@ -265,7 +265,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 12.5 points in 28 minutes (recent average 12.6 in 29), 20% to go over.\nInjuries: Los Angeles Lakers: Luka Dončić out. Philadelphia 76ers: Joel Embiid out."
+   "note": "Stats do NOT agree: we project 12.5 points in 28 minutes (recent average 12.6 in 29), 20% to go over.\nInjuries: Los Angeles Lakers: Luka Dončić out. Philadelphia 76ers: Joel Embiid out.",
+   "post": "2136568947776340031",
+   "posted_utc": "2026-12-25T21:05:07+00:00"
   },
   {
    "id": "16da7",
@@ -376,8 +378,8 @@
    "start_utc": "2026-12-25T18:00:00+00:00",
    "picked_utc": "2026-12-25T15:20:03.742823+00:00",
    "clv": -3.1,
-   "result": "OPEN",
-   "units_won": null,
+   "result": "WIN",
+   "units_won": 0.27,
    "note": "",
    "post": "2136483384205394316",
    "posted_utc": "2026-12-25T15:25:07+00:00"
