@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T15:05+00:00",
+ "updated": "2026-12-25T15:25+00:00",
  "unit_pct": 1,
  "summary": {
-  "picks": 134,
+  "picks": 135,
   "valued": 125,
   "clv": 1.2,
   "pm": 1.0,
@@ -83,7 +83,7 @@
   },
   {
    "name": "NFL games",
-   "picks": 1,
+   "picks": 2,
    "valued": 1,
    "clv": 5.2,
    "pm": 0.0,
@@ -241,6 +241,27 @@
  ],
  "picks": [
   {
+   "id": "89a7c",
+   "sport": "NFL",
+   "kind": "game",
+   "bet": "Green Bay Packers +3.5",
+   "matchup": "Green Bay Packers at Chicago Bears",
+   "book": "BetMGM",
+   "price": "-110",
+   "fair": 1.89,
+   "close": null,
+   "edge": 1.1,
+   "sources": "BetOnline, Pinnacle",
+   "units": 0.3,
+   "start": "Dec 25, 1:00 PM ET",
+   "start_utc": "2026-12-25T18:00:00+00:00",
+   "picked_utc": "2026-12-25T15:20:03.742823+00:00",
+   "clv": null,
+   "result": "OPEN",
+   "units_won": null,
+   "note": ""
+  },
+  {
    "id": "9f930",
    "sport": "NBA",
    "kind": "prop",
@@ -259,7 +280,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats agree: we project 6.6 rebounds in 33 minutes (recent average 6.4 in 33), 65% to go under.\nInjuries: New York Knicks: Landry Shamet, Miles McBride out. San Antonio Spurs: De'Aaron Fox, Keldon Johnson out."
+   "note": "Stats agree: we project 6.6 rebounds in 33 minutes (recent average 6.4 in 33), 65% to go under.\nInjuries: New York Knicks: Landry Shamet, Miles McBride out. San Antonio Spurs: De'Aaron Fox, Keldon Johnson out.",
+   "post": "2136478351116099674",
+   "posted_utc": "2026-12-25T15:05:07+00:00"
   },
   {
    "id": "92e98",
@@ -280,7 +303,9 @@
    "clv": null,
    "result": "OPEN",
    "units_won": null,
-   "note": "Stats do NOT agree: we project 5.2 rebounds in 24 minutes (recent average 5.7 in 24), 45% to go under.\nInjuries: New York Knicks: Landry Shamet, Miles McBride out. San Antonio Spurs: De'Aaron Fox, Keldon Johnson out."
+   "note": "Stats do NOT agree: we project 5.2 rebounds in 24 minutes (recent average 5.7 in 24), 45% to go under.\nInjuries: New York Knicks: Landry Shamet, Miles McBride out. San Antonio Spurs: De'Aaron Fox, Keldon Johnson out.",
+   "post": "2136478351116099674",
+   "posted_utc": "2026-12-25T15:05:07+00:00"
   },
   {
    "id": "be90a",
