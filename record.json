@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-25T21:45+00:00",
+ "updated": "2026-12-25T22:05+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 140,
-  "valued": 132,
+  "valued": 133,
   "clv": 1.2,
   "pm": 0.9,
-  "beat_close": 98,
+  "beat_close": 99,
   "wins": 72,
   "losses": 59,
   "pushes": 0,
   "units": -1.2,
   "risked": 76.2,
-  "clv_exact": 1.2242,
-  "pm_exact": 0.9295
+  "clv_exact": 1.2241,
+  "pm_exact": 0.9225
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 132,
+  "n": 133,
   "target": 150
  },
  "groups": [
   {
    "name": "NBA props",
    "picks": 82,
-   "valued": 78,
+   "valued": 79,
    "clv": 1.5,
    "pm": 1.0,
-   "beat_close": 57,
+   "beat_close": 58,
    "wins": 39,
    "losses": 37,
    "pushes": 0,
    "units": -3.1,
    "risked": 43.5,
-   "clv_exact": 1.5321,
-   "pm_exact": 1.0479
+   "clv_exact": 1.5278,
+   "pm_exact": 1.0346
   },
   {
    "name": "NCAAM games",
@@ -244,6 +244,7 @@
   1.22,
   1.23,
   1.2,
+  1.22,
   1.22
  ],
  "picks": [
@@ -256,14 +257,14 @@
    "book": "BetMGM",
    "price": "+105",
    "fair": 2.0,
-   "close": null,
+   "close": 2.03,
    "edge": 2.5,
    "sources": "BetOnline, Pinnacle",
    "units": 0.6,
    "start": "Dec 25, 5:00 PM ET",
    "start_utc": "2026-12-25T22:00:00+00:00",
    "picked_utc": "2026-12-25T21:00:03.764159+00:00",
-   "clv": null,
+   "clv": 1.2,
    "result": "OPEN",
    "units_won": null,
    "note": "Stats do NOT agree: we project 12.5 points in 28 minutes (recent average 12.6 in 29), 20% to go over.\nInjuries: Los Angeles Lakers: Luka Dončić out. Philadelphia 76ers: Joel Embiid out.",
