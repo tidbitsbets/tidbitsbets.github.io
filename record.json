@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-26T01:05+00:00",
+ "updated": "2026-12-26T01:25+00:00",
  "unit_pct": 1,
  "summary": {
   "picks": 142,
-  "valued": 133,
+  "valued": 135,
   "clv": 1.2,
   "pm": 0.9,
-  "beat_close": 99,
+  "beat_close": 100,
   "wins": 77,
   "losses": 59,
   "pushes": 0,
   "units": 1.6,
   "risked": 79.5,
-  "clv_exact": 1.2241,
-  "pm_exact": 0.9225
+  "clv_exact": 1.2141,
+  "pm_exact": 0.9106
  },
  "verdict": {
   "state": "IN PROGRESS",
-  "n": 133,
+  "n": 135,
   "target": 150
  },
  "groups": [
@@ -54,17 +54,17 @@
   {
    "name": "NFL props",
    "picks": 18,
-   "valued": 13,
-   "clv": 0.9,
-   "pm": 1.5,
-   "beat_close": 10,
+   "valued": 15,
+   "clv": 0.8,
+   "pm": 1.4,
+   "beat_close": 11,
    "wins": 10,
    "losses": 6,
    "pushes": 0,
    "units": 1.8,
    "risked": 8.2,
-   "clv_exact": 0.8769,
-   "pm_exact": 1.4755
+   "clv_exact": 0.8333,
+   "pm_exact": 1.3741
   },
   {
    "name": "NBA games",
@@ -245,7 +245,9 @@
   1.23,
   1.2,
   1.22,
-  1.22
+  1.22,
+  1.24,
+  1.21
  ],
  "picks": [
   {
@@ -257,14 +259,14 @@
    "book": "DraftKings",
    "price": "-122",
    "fair": 1.78,
-   "close": null,
+   "close": 1.76,
    "edge": 2.0,
    "sources": "BetOnline, Pinnacle",
    "units": 0.6,
    "start": "Dec 25, 8:15 PM ET",
    "start_utc": "2026-12-26T01:15:00+00:00",
    "picked_utc": "2026-12-25T22:20:03.751664+00:00",
-   "clv": null,
+   "clv": 3.2,
    "result": "OPEN",
    "units_won": null,
    "note": "",
@@ -280,14 +282,14 @@
    "book": "DraftKings",
    "price": "+115",
    "fair": 2.13,
-   "close": null,
+   "close": 2.2,
    "edge": 1.1,
    "sources": "BetOnline, Pinnacle",
    "units": 0.25,
    "start": "Dec 25, 8:15 PM ET",
    "start_utc": "2026-12-26T01:15:00+00:00",
    "picked_utc": "2026-12-25T22:20:03.751664+00:00",
-   "clv": null,
+   "clv": -2.1,
    "result": "OPEN",
    "units_won": null,
    "note": "",
